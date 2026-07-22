@@ -9,7 +9,7 @@ const Error404 = () => {
     <main className="bg-black flex flex-col items-center justify-center px-6 text-center p-10">
       <div className="max-w-md w-full flex flex-col items-center gap-6 animate-fadeIn">
         
-        {/* Número 404 grande con acento en color naranja */}
+        {/* Número 404 */}
         <span 
           className="text-8xl md:text-9xl text-[var(--color-orange)] leading-none select-none"
           style={{ fontFamily: "Mirtha Display" }}

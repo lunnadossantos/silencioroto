@@ -59,7 +59,6 @@ function Nosotros() {
         </section>
 
         <div className="mx-auto px-6 md:px-8 lg:px-40">
-          {/* Intro con espacio inferior recortado */}
           <section className="py-8 lg:py-12">
             <p 
               className="text-sm md:text-base text-[var(--color-gray)]"
@@ -69,7 +68,6 @@ function Nosotros() {
             </p>
           </section>
 
-          {/* Sección de Equipo con espacio superior recortado */}
           <section className="pt-6 pb-16 flex flex-col gap-12">
             <h2 className="text-[var(--color-orange)] text-xs uppercase tracking-[0.2em] font-semibold font-sans">
               // EL EQUIPO DETRÁS DEL FESTIVAL

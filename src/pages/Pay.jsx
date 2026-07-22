@@ -13,23 +13,18 @@ const CheckoutPage = () => {
   const navigate = useNavigate();
   const location = useLocation();
   const [currentStep, setCurrentStep] = useState(1);
-
-  // Referencia para las migas de pan (puedes mantenerla si la usas en otro sitio, si no, se puede borrar)
   const stepsRef = useRef(null);
 
-  // FUNCIÓN MODIFICADA: Ahora cambia el paso y sube arriba del todo de la página
   const changeStepAndScroll = (stepNumber) => {
     setCurrentStep(stepNumber);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  // Estados del paso 1
   const [ticketType, setTicketType] = useState(location.state?.ticketType || 'individual');
   const [selectedDay, setSelectedDay] = useState(location.state?.selectedDay || null);
   const [selectedMovie, setSelectedMovie] = useState(location.state?.selectedMovie || null);
   const [quantity, setQuantity] = useState(1);
 
-  // Estados del paso 2
   const [formData, setFormData] = useState({
     nombre: '',
     apellidos: '',
@@ -39,7 +34,6 @@ const CheckoutPage = () => {
   });
   const [errors, setErrors] = useState({});
 
-  // Estados del paso 4 (Pago)
   const [paymentData, setPaymentData] = useState({
     cardNumber: '',
     expiryDate: '',

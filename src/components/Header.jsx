@@ -18,7 +18,6 @@ function Header() {
   return (
     <>
       <header className="fixed top-0 left-0 w-full z-50 bg-black flex items-center justify-between border-b border-[var(--color-beige)] py-4 px-6">
-        {/* Añadido onClick para cerrar el menú al volver a la Home */}
         <Link to="/" onClick={() => setMenuOpen(false)}>
           <img src={logo} alt="Silencio Roto" />
         </Link>

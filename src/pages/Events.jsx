@@ -75,10 +75,8 @@ const Events = () => {
               key={actividad.id}
               className="border-b border-[var(--color-gray)]/50 py-8"
             >
-              {/* Añadido lg:items-center para la alineación vertical perfecta */}
               <div className="flex flex-col gap-3 lg:flex-row lg:gap-16 lg:justify-center lg:items-center lg:py-2">
 
-                {/* Columna Izquierda: Tipo, Titulo e Invitado */}
                 <div className="lg:w-1/4 shrink-0 mb-4 lg:mb-0">
 
                   <p
@@ -106,7 +104,7 @@ const Events = () => {
                     {actividad.descripcion}
                   </p>
 
-                  {/* Contenedor agrupado a la izquierda con un punto de separación */}
+                  {/* Contenedor agrupado a la izquierda */}
                   <div
                     className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-wider text-[var(--color-orange)]"
                     style={{ fontFamily: "Plus Jakarta Sans" }}

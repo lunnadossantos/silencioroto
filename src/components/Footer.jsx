@@ -7,9 +7,9 @@ import logo from "../assets/img/logo-footer.svg";
 import Button from '../components/Button';
 
 function Footer() {
-  const [estadoSuscripcion, setEstadoSuscripcion] = useState("natural"); // "natural" o "exito"
+  const [estadoSuscripcion, setEstadoSuscripcion] = useState("natural");
   const [email, setEmail] = useState("");
-  const [error, setError] = useState(""); // Guarda el mensaje de error actual
+  const [error, setError] = useState("");
 
   const footerLinks = [
     { to: "/sobre-nosotros", label: "Sobre nosotros" },
@@ -28,7 +28,7 @@ function Footer() {
   const handleSuscripcion = (e) => {
     e.preventDefault();
     
-    // Si ya está en estado de éxito, bloqueamos clics adicionales
+    // Si ya está en estado de éxito, se bloquean clics adicionales
     if (estadoSuscripcion === "exito") return;
 
     // 1. Validación: Campo vacío
@@ -43,13 +43,12 @@ function Footer() {
       return;
     }
 
-    // Si pasa las validaciones, limpiamos errores y activamos éxito
+    // Si pasa las validaciones, limpia errores y activa éxito
     setError("");
     setEstadoSuscripcion("exito");
-    const correoGuardado = email; // Mantenemos el valor un instante si es necesario
+    const correoGuardado = email;
     setEmail("");
 
-    // Aumentado a 3500ms (3.5 segundos) a petición del usuario
     setTimeout(() => {
       setEstadoSuscripcion("natural");
     }, 3500);
@@ -72,7 +71,7 @@ function Footer() {
 
           <form onSubmit={handleSuscripcion} className="flex flex-col gap-2">
             <input
-              type="text" // Cambiado a text para controlar la validación nativa manualmente con nuestro diseño de error
+              type="text"
               value={email}
               onChange={(e) => {
                 setEmail(e.target.value);
@@ -84,7 +83,6 @@ function Footer() {
               }`}
             />
 
-            {/* Mensaje de error condicional con tipografía del ecosistema */}
             {error && (
               <p 
                 className="text-black text-xs font-medium tracking-wide mt-0.5 mb-1"

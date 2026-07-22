@@ -65,21 +65,20 @@ const Home = () => {
 
         <div className="w-full h-[calc(100dvh)] -mt-[55px] flex flex-col overflow-hidden">
 
-  {/* 1. SECCIÓN DE LA IMAGEN: h-full y min-h-0 cortan el comportamiento elástico de la foto */}
-  <section className="relative w-full h-full min-h-0">
-    <img
-      src={heroHome}
-      alt="Silencio Roto Festival"
-      className="w-full h-full object-cover object-[35%_center]"
-    />
-  </section>
+          <section className="relative w-full h-full min-h-0">
+            <img
+              src={heroHome}
+              alt="Silencio Roto Festival"
+              className="w-full h-full object-cover object-[35%_center]"
+            />
+          </section>
 
-  {/* 2. BOTÓN ENTRADAS */}
-  <section className="w-full shrink-0">
-    <Button to={`/entradas`} text="ENTRADAS" variant="primary" />
-  </section>
+          {/* 2. BOTÓN ENTRADAS */}
+          <section className="w-full shrink-0">
+            <Button to={`/entradas`} text="ENTRADAS" variant="primary" />
+          </section>
 
-</div>
+        </div>
 
         {/* CONTENEDOR CENTRAL */}
         <div className="w-full mx-auto md:max-w-2xl lg:max-w-4xl xl:max-w-6xl flex flex-col gap-20 lg:gap-30 mt-12">

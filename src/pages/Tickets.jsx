@@ -73,8 +73,6 @@ const TicketCards = () => {
           </p>
         </section>
 
-        {/* Contenedor Flex con justificación centrada para la tercera tarjeta en tablet */}
-        {/* Contenedor Flex con justificación centrada para la tercera tarjeta desde el corte sm */}
         <div className="max-w-7xl mx-auto pb-12 flex flex-wrap gap-6 lg:gap-8 justify-center items-stretch">
           {tickets.map((ticket, index) => (
             <div
@@ -87,7 +85,6 @@ const TicketCards = () => {
                   {ticket.titulo}
                 </h3>
 
-                {/* Min-height adaptado a sm para que las dos primeras tarjetas queden simétricas */}
                 <p className="text-[var(--color-beige)] text-sm mb-6 sm:min-h-[40px]" style={{ fontFamily: "Plus Jakarta Sans" }}>
                   {ticket.descripcion}
                 </p>

@@ -66,7 +66,6 @@ function FAQ() {
             </p>
           </section>
 
-          {/* FAQ UNIFICADO (MÓVIL Y ESCRITORIO) */}
           <section className=" flex flex-col gap-4 mb-18">
 
             <div className="flex flex-col w-full">
@@ -97,7 +96,6 @@ function FAQ() {
                       </span>
                     </button>
 
-                    {/* Contenedor de respuesta animado */}
                     <div
                       className={`grid transition-all duration-300 ease-in-out ${
                         isOpen 
