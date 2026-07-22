@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+:root {
+  --color-beige: #F2E4C9;
+  --color-orange: #B44E00;
+  --color-gray: #858585;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+body{
+  background-color: black;
+}
+
+@font-face{
+  font-family: "Mirtha Display";
+  src: url("./assets/fonts/mirthadisplaytrial-regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face{
+  font-family: "Plus Jakarta Sans";
+  src: url("./assets/fonts/PlusJakartaSans-VariableFont_wght.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
