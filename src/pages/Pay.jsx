@@ -233,7 +233,7 @@ const CheckoutPage = () => {
         )}
 
         {/* CONTENEDOR PRINCIPAL */}
-        <div className="w-full max-w-2xl mx-auto px-4 flex flex-col gap-8">
+        <div className="w-full max-w-2xl mx-auto flex flex-col gap-8">
 
           {/* PANTALLA PASO FINAL: RESERVA COMPLETADA */}
           {isSuccess ? (
@@ -531,19 +531,10 @@ const CheckoutPage = () => {
 
                     <div className="flex flex-col gap-3 mt-4">
                       <Button
-                        type="button"
+                        type="submit" // 1. Cambiamos a type "submit" para que active el onSubmit del formulario
                         disabled={isProcessing}
                         variant="primary"
-                        onClick={() => {
-                          setIsProcessing(true);
-                          setTimeout(() => {
-                            setIsProcessing(false);
-                            const randomRef = `SR-2026-${Math.floor(10000 + Math.random() * 90000)}`;
-                            setOrderReference(randomRef);
-                            setIsSuccess(true);
-                            window.scrollTo({ top: 0, behavior: 'smooth' });
-                          }, 2500);
-                        }}
+                        onClick={handlePaymentSubmit} // 2. Llamamos a handlePaymentSubmit en lugar del código directo
                         text={
                           isProcessing ? (
                             <span className="flex items-center justify-center gap-3">
