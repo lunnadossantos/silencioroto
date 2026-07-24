@@ -253,7 +253,7 @@ const CheckoutPage = () => {
               </div>
 
               <div className="flex flex-col gap-4 px-2">
-                <p style={{ fontFamily: "Plus Jakarta Sans" }} className="text-[var(--color-gray)] text-sm">
+                <p style={{ fontFamily: "Plus Jakarta Sans" }} className="text-[var(--color-gray)] text-base">
                   Las entradas han sido enviadas al correo electrónico indicado durante el proceso de compra.
                 </p>
               </div>
