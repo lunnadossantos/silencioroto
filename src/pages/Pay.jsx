@@ -225,10 +225,10 @@ const CheckoutPage = () => {
         {/* 2. MIGAS DE PAN */}
         {!isSuccess && (
           <nav ref={stepsRef} className="flex gap-5 justify-center lg:gap-30 border-b border-[var(--color-gray)] px-4 py-2 mb-8 uppercase text-xs lg:text-base scroll-mt-6 ">
-            <span className={currentStep === 1 ? "text-[var(--color-orange)] " : "text-[var(--color-gray)]"}>1. Selección</span>
-            <span className={currentStep === 2 ? "text-[var(--color-orange)]" : "text-[var(--color-gray)]"}>2. Datos</span>
-            <span className={currentStep === 3 ? "text-[var(--color-orange)]" : "text-[var(--color-gray)]"}>3. Resumen</span>
-            <span className={currentStep === 4 ? "text-[var(--color-orange)]" : "text-[var(--color-gray)]"}>4. Pago</span>
+            <span className={currentStep === 1 ? "text-[var(--color-orange)] " : "text-[var(--color-gray)]"}>Selección</span>
+            <span className={currentStep === 2 ? "text-[var(--color-orange)]" : "text-[var(--color-gray)]"}>Datos</span>
+            <span className={currentStep === 3 ? "text-[var(--color-orange)]" : "text-[var(--color-gray)]"}>Resumen</span>
+            <span className={currentStep === 4 ? "text-[var(--color-orange)]" : "text-[var(--color-gray)]"}>Pago</span>
           </nav>
         )}
 
@@ -282,7 +282,7 @@ const CheckoutPage = () => {
               {/* VISTA DEL PASO 1: SELECCIÓN */}
               {currentStep === 1 && (
                 <>
-                  <p className="text-sm md:text-base lg:text-base text-[var(--color-gray)]"
+                  <p className="text-base lg:text-lg lg:text-base text-[var(--color-gray)]"
                     style={{ fontFamily: "Plus Jakarta Sans" }}>
                     Las entradas están sujetas a disponibilidad. Máximo 9 entradas por compra.
                   </p>
@@ -393,7 +393,7 @@ const CheckoutPage = () => {
               {/* VISTA DEL PASO 2: DATOS DEL PAGADOR */}
               {currentStep === 2 && (
                 <form style={{ fontFamily: "Plus Jakarta Sans" }} onSubmit={handleNextStepTwo} className="flex flex-col gap-7">
-                  <h2 className="text-sm md:text-base lg:text-base text-[var(--color-gray)]">Rellene los datos para recibir sus entradas y gestionar la compra. Las entradas se enviarán al correo electrónico indicado.</h2>
+                  <h2 className="text-base lg:text-lg lg:text-base text-[var(--color-gray)]">Rellene los datos para recibir sus entradas y gestionar la compra. Las entradas se enviarán al correo electrónico indicado.</h2>
                   {['nombre', 'apellidos', 'email', 'confirmEmail'].map((field) => (
                     <div key={field} className="flex flex-col gap-1.5">
                       <label className="text-xs uppercase text-[var(--color-orange)] tracking-wider">
@@ -431,11 +431,11 @@ const CheckoutPage = () => {
               {/* VISTA DEL PASO 3: RESUMEN DE COMPRA */}
               {currentStep === 3 && (
                 <div style={{ fontFamily: "Plus Jakarta Sans" }} className="flex flex-col gap-6">
-                  <p className="text-sm md:text-base lg:text-base text-[var(--color-gray)]">Revise que toda la información a continuación es correcta para proceder al pago.</p>
+                  <p className="text-base lg:text-lg lg:text-base text-[var(--color-gray)]">Revise que toda la información a continuación es correcta para proceder al pago.</p>
                   <div className="flex flex-col">
                     <div className="flex justify-between items-center py-4 border-b border-[var(--color-gray)] text-sm"><span className="text-[var(--color-orange)] uppercase tracking-wider">Tipo Entrada</span><span className="text-[var(--color-gray)]">{getTicketLabel()}</span></div>
                     <div className="flex justify-between items-center py-4 border-b border-[var(--color-gray)] text-sm"><span className="text-[var(--color-orange)] uppercase tracking-wider">Fecha y Hora</span><span className="text-[var(--color-gray)]">{getFormattedDate()} {selectedMovie && `· ${selectedMovie.hora}h`}</span></div>
-                    {ticketType === 'individual' && selectedMovie && (<div className="flex justify-between items-center py-4 border-b border-[var(--color-gray)] text-sm"><span className="text-[var(--color-orange)] uppercase tracking-wider">Proyección</span><span className="text-[var(--color-gray)] truncate max-w-[240px]">{selectedMovie.titulo}</span></div>)}
+                    {ticketType === 'individual' && selectedMovie && (<div className="flex justify-between items-center py-4 border-b border-[var(--color-gray)] text-sm"><span className="text-[var(--color-orange)] uppercase tracking-wider">Proyección</span><span className="text-[var(--color-gray)] truncate max-w-[180px]">{selectedMovie.titulo}</span></div>)}
                     <div className="flex justify-between items-center py-4 border-b border-[var(--color-gray)] text-sm"><span className="text-[var(--color-orange)] uppercase tracking-wider">Cantidad de Entradas</span><span className="text-[var(--color-gray)]">{quantity}</span></div>
                     <div className="flex justify-between items-center py-4 border-b border-[var(--color-gray)] text-sm"><span className="text-[var(--color-orange)] uppercase tracking-wider">Contacto</span><span className="text-[var(--color-gray)] truncate max-w-[240px]">{formData.email}</span></div>
                     <div className="flex justify-between items-center py-4 border-b border-[var(--color-gray)] text-sm"><span className="text-[var(--color-orange)] uppercase tracking-wider">Total</span><span className="text-[var(--color-gray)] ">{PRICES[ticketType] * quantity} € / I.V.A. Incluido</span></div>
@@ -454,7 +454,7 @@ const CheckoutPage = () => {
               {/* VISTA DEL PASO 4: PAGO */}
               {currentStep === 4 && (
                 <div className="flex flex-col gap-6" style={{ fontFamily: "Plus Jakarta Sans" }}>
-                  <p className="text-sm md:text-base lg:text-base text-[var(--color-gray)]">
+                  <p className="text-base lg:text-lg lg:text-base text-[var(--color-gray)]">
                     Su reserva está casi lista. Finalice el proceso de pago para confirmar las entradas.
                   </p>
 

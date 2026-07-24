@@ -64,7 +64,7 @@ function Nosotros() {
               className="text-base lg:text-lg text-[var(--color-gray)]"
               style={{ fontFamily: "Plus Jakarta Sans" }}
             >
-              Silencio Roto es el resultado del trabajo de cinco personas unidas por un interés común: el cine documental, las historias reales y el poder de las narrativas para generar reflexión.Desde ámbitos como la programación, la comunicación y el diseño, el equipo trabaja para construir una experiencia más allá de las proyecciones.
+              Silencio Roto es el resultado del trabajo de cinco personas unidas por un interés común: el cine documental, las historias reales y el poder de las narrativas para generar reflexión.
             </p>
           </section>
 
