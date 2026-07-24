@@ -102,7 +102,7 @@ const Home = () => {
 
                 {/* Párrafo*/}
                 <p
-                  className="text-sm md:text-base text-[var(--color-gray)] font-light leading-relaxed opacity-90"
+                  className="text-base lg:text-lg text-[var(--color-gray)] font-light leading-relaxed opacity-90"
                   style={{ fontFamily: "Plus Jakarta Sans" }}
                 >
                   Silencio Roto no es un festival sobre crímenes. Es un festival donde se transforma al público en parte activa de la memoria colectiva, alejándolo del consumo morboso. Simboliza el momento en el que una historia olvidada encuentra un espacio para ser escuchada.
@@ -197,7 +197,7 @@ const Home = () => {
             <span className="text-sm md:text-base uppercase text-[var(--color-orange)] tracking-widest block mb-2">
               DOCUMENTALES DESTACADOS
             </span>
-            <p className="text-sm md:text-base text-[var(--color-gray)] font-light mb-8">
+            <p className="text-base lg:text-lg text-[var(--color-gray)] font-light mb-8">
               Obras seleccionadas por su extraordinario valor ético, rigor documental y capacidad para redescubrir la verdad desde perspectivas inéditas. Historias clave que definen la esencia de esta edición.
             </p>
 
@@ -237,7 +237,7 @@ const Home = () => {
 
           {/* 7. EVENTOS DESTACADOS */}
           <section className="w-full px-6">
-            <span className="text-sm md:text-base uppercase text-[var(--color-orange)] tracking-widest block mb-2">
+            <span className="text-base lg:text-lg uppercase text-[var(--color-orange)] tracking-widest block mb-2">
               EVENTOS DESTACADOS
             </span>
             <p className="text-sm md:text-base text-[var(--color-gray)] font-light mb-8">
