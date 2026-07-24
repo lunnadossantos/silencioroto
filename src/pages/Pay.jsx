@@ -224,7 +224,7 @@ const CheckoutPage = () => {
 
         {/* 2. MIGAS DE PAN */}
         {!isSuccess && (
-          <nav ref={stepsRef} className="flex gap-5 justify-center lg:gap-30 border-b border-[var(--color-gray)] px-4 py-2 mb-8 uppercase text-xs lg:text-base scroll-mt-6 ">
+          <nav ref={stepsRef} className="flex gap-5 justify-center lg:gap-30 border-b border-[var(--color-gray)] px-4 py-2 mb-8 uppercase text-base lg:text-lg scroll-mt-6 ">
             <span className={currentStep === 1 ? "text-[var(--color-orange)] " : "text-[var(--color-gray)]"}>Selección</span>
             <span className={currentStep === 2 ? "text-[var(--color-orange)]" : "text-[var(--color-gray)]"}>Datos</span>
             <span className={currentStep === 3 ? "text-[var(--color-orange)]" : "text-[var(--color-gray)]"}>Resumen</span>
