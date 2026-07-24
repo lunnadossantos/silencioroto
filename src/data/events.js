@@ -86,7 +86,7 @@ export const CATALOGO_ACTIVIDADES = [
     id: 7,
     destacado: false,
     tipo: 'Debate',
-    titulo: 'Ética, espectáculo y audiencia',
+    titulo: 'Realidad, show y audiencia',
     profesion: 'Periodistas y criminólogos',
     fecha: '17/10/2026',
     hora: '20:30',

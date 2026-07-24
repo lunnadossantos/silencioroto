@@ -32,7 +32,7 @@ const Events = () => {
       <div className=" px-6 md:px-8 lg:px-40 py-12">
         <section className="mb-12">
           <p
-            className="text-sm md:text-base text-[var(--color-gray)]"
+            className="text-base lg:text-lg text-[var(--color-gray)]"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             Encuentros, coloquios, talleres y debates que amplían la experiencia
@@ -55,7 +55,7 @@ const Events = () => {
                 className="pb-3"
               >
                 <span
-                  className={`cursor-pointer uppercase transition-colors ${selectedDay === item.day
+                  className={`text-sm lg:text-base cursor-pointer uppercase transition-colors ${selectedDay === item.day
                     ? "text-[var(--color-orange)]"
                     : "text-[var(--color-gray)]"
                     }`}

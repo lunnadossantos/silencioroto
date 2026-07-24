@@ -57,7 +57,7 @@ function FAQ() {
           {/* Intro */}
           <section className="py-8 lg:py-12">
             <p
-              className="text-sm md:text-base text-[var(--color-gray)]"
+              className="text-base lg:text-lg text-[var(--color-gray)]"
               style={{ fontFamily: "Plus Jakarta Sans" }}
             >
               Aquí encontrarás respuestas a las preguntas más habituales sobre

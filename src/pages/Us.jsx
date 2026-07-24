@@ -61,10 +61,10 @@ function Nosotros() {
         <div className="mx-auto px-6 md:px-8 lg:px-40">
           <section className="py-8 lg:py-12">
             <p 
-              className="text-sm md:text-base text-[var(--color-gray)]"
+              className="text-base lg:text-lg text-[var(--color-gray)]"
               style={{ fontFamily: "Plus Jakarta Sans" }}
             >
-              Silencio Roto es el resultado del trabajo de cinco personas unidas por un interés común: el cine documental, las historias reales y el poder de las narrativas para generar reflexión.Desde ámbitos como la programación, la comunicación, el diseño y la gestión cultural, el equipo trabaja de forma conjunta para construir una experiencia que va más allá de las proyecciones.
+              Silencio Roto es el resultado del trabajo de cinco personas unidas por un interés común: el cine documental, las historias reales y el poder de las narrativas para generar reflexión.Desde ámbitos como la programación, la comunicación y el diseño, el equipo trabaja para construir una experiencia más allá de las proyecciones.
             </p>
           </section>
 
@@ -92,7 +92,7 @@ function Nosotros() {
                   {/* Nombre y Cargo */}
                   <div className="md:col-span-4 flex flex-col justify-start">
                     <h3
-                      className="text-[var(--color-beige)] text-2xl lg:text-3xl tracking-wide uppercase mb-1"
+                      className="text-[var(--color-beige)] text-3xl lg:text-4xl tracking-wide uppercase mb-1"
                       style={{ fontFamily: "Mirtha Display" }}
                     >
                       {member.name}
@@ -108,7 +108,7 @@ function Nosotros() {
                   {/* Descripción */}
                   <div className="md:col-span-6 flex items-center mt-2 md:mt-0">
                     <p
-                      className="text-[var(--color-gray)] text-sm md:text-base leading-relaxed opacity-90 "
+                      className="text-[var(--color-gray)] text-base lg:text-lg leading-relaxed opacity-90 "
                       style={{ fontFamily: "Plus Jakarta Sans" }}
                     >
                       {member.description}

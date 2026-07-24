@@ -40,7 +40,7 @@ const Category = () => {
           </h2>
 
           <p
-            className="text-sm md:text-base text-[var(--color-gray)]"
+            className="text-base lg:text-lg text-[var(--color-gray)]"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             Las obras programadas abordan investigaciones, testimonios y acontecimientos que han dejado huella en la sociedad, invitando a la reflexión y al debate. Todas las proyecciones se presentan en versión original.

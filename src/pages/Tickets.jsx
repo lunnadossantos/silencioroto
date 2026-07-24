@@ -21,7 +21,7 @@ const TicketCards = () => {
     {
       id: "diario",
       titulo: "ABONO DIARIO",
-      descripcion: "Un pase de 24 horas para acceder al festival en su totalidad.",
+      descripcion: "Un pase de 24 horas para acceder al festival.",
       caracteristicas: [
         "Acceso ilimitado a las sesiones de una jornada.",
         "A elegir entre viernes, sábado o domingo.",
@@ -64,7 +64,7 @@ const TicketCards = () => {
         {/* Intro */}
         <section className="py-8 lg:py-12">
           <p
-            className="text-sm md:text-base text-[var(--color-gray)]"
+            className="text-base lg:text-lg text-[var(--color-gray)]"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             Elige la modalidad que mejor se adapte a tu recorrido: desde sesiones individuales
@@ -91,7 +91,7 @@ const TicketCards = () => {
 
                 <ul className="space-y-3.5 mb-8">
                   {ticket.caracteristicas.map((feature, idx) => (
-                    <li key={idx} className="flex items-start gap-3 text-xs text-[var(--color-gray)]" style={{ fontFamily: "Plus Jakarta Sans" }}>
+                    <li key={idx} className="flex items-start gap-3 text-sm text-[var(--color-gray)]" style={{ fontFamily: "Plus Jakarta Sans" }}>
                       <svg
                         className="w-4 h-4 text-[var(--color-orange)] shrink-0 mt-0.5"
                         fill="none"

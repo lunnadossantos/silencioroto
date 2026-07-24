@@ -133,7 +133,7 @@ const Home = () => {
               <div className="flex flex-col text-sm mt-2">
                 <div className="flex justify-between items-center py-3.5 border-b border-[var(--color-gray)]/60">
                   <span style={{ fontFamily: "Mirtha Display" }} className="text-[var(--color-beige)] text-2xl lg:text-3xl">Proyecciones</span>
-                  <span className="text-xs lg:text-base text-[var(--color-gray)] font-light">Cine Albéniz</span>
+                  <span className="text-sm lg:text-base text-[var(--color-gray)] font-light">Cine Albéniz</span>
                 </div>
                 <div className="flex justify-between items-center py-3.5 border-b border-[var(--color-gray)]/60">
                   <span style={{ fontFamily: "Mirtha Display" }} className="text-[var(--color-beige)] text-2xl lg:text-3xl">Voces expertas</span>
@@ -237,10 +237,10 @@ const Home = () => {
 
           {/* 7. EVENTOS DESTACADOS */}
           <section className="w-full px-6">
-            <span className="text-base lg:text-lg uppercase text-[var(--color-orange)] tracking-widest block mb-2">
+            <span className="text-sm md:text-base uppercase text-[var(--color-orange)] tracking-widest block mb-2">
               EVENTOS DESTACADOS
             </span>
-            <p className="text-sm md:text-base text-[var(--color-gray)] font-light mb-8">
+            <p className="text-base lg:text-lg text-[var(--color-gray)] font-light mb-8">
               Nuestras citas principales con invitados excepcionales. Mesas redondas y ponencias exclusivas donde creadores, periodistas y expertos judiciales abren el debate cara a cara con el público.
             </p>
 
