@@ -49,7 +49,7 @@ const Category = () => {
 
         {/* SELECTOR DÍAS */}
         <section className="mb-12">
-          <div className="flex gap-10 justify-center lg:gap-40 border-b border-[var(--color-gray)]">
+          <div className="flex gap-10 justify-center md:gap-25 lg:gap-40 border-b border-[var(--color-gray)]">
 
             {[
               { day: "16", label: "VIERNES 16" },

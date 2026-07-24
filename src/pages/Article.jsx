@@ -53,9 +53,9 @@ const Article = () => {
           style={{ objectPosition: imagePosition }}
         />
 
-        <div className="absolute -bottom-6 md:-bottom-8 lg:-bottom-10 left-4 lg:left-20">
+        <div className="absolute -bottom-6 md:-bottom-8 lg:-bottom-10 left-4 lg:left-40">
           <h1
-            className="text-4xl lg:text-6xl"
+            className="text-5xl md:text-6xl lg:text-6xl"
             style={{ fontFamily: "Mirtha Display" }}
           >
             {titulo}
