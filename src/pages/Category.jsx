@@ -43,7 +43,7 @@ const Category = () => {
             className="text-base lg:text-lg text-[var(--color-gray)]"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
-            Las obras programadas abordan investigaciones, testimonios y acontecimientos que han dejado huella en la sociedad, invitando a la reflexión y al debate. Todas las proyecciones se presentan en versión original.
+            Selección de documentales que exploran casos reales de crimen, justicia y memoria. Todas las proyecciones se presentan en versión original.
           </p>
         </section>
 

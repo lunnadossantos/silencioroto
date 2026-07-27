@@ -198,7 +198,7 @@ const Home = () => {
               DOCUMENTALES DESTACADOS
             </span>
             <p className="text-base lg:text-lg text-[var(--color-gray)] font-light mb-8">
-              Obras seleccionadas por su extraordinario valor ético, rigor documental y capacidad para redescubrir la verdad desde perspectivas inéditas. Historias clave que definen la esencia de esta edición.
+              Obras seleccionadas por su extraordinario valor ético, rigor documental y capacidad para redescubrir la verdad desde perspectivas inéditas.
             </p>
 
             {/* Mobile */}
@@ -241,7 +241,7 @@ const Home = () => {
               EVENTOS DESTACADOS
             </span>
             <p className="text-base lg:text-lg text-[var(--color-gray)] font-light mb-8">
-              Nuestras citas principales con invitados excepcionales. Mesas redondas y ponencias exclusivas donde creadores, periodistas y expertos judiciales abren el debate cara a cara con el público.
+              Mesas redondas y ponencias exclusivas donde creadores, periodistas y expertos judiciales abren el debate cara a cara con el público.
             </p>
 
             {/* Mobile */}

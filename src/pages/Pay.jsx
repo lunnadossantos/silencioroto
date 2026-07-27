@@ -328,7 +328,7 @@ const CheckoutPage = () => {
                             className={`cursor-pointer w-full py-3 px-4 border text-left text-s transition-all flex justify-between items-center ${selectedMovie?.id === movie.id ? 'border-[var(--color-orange)] text-[var(--color-orange)] bg-[var(--color-orange)]/5' : 'border-[var(--color-gray)] text-[var(--color-gray)] hover:border-[var(--color-gray)]'}`}
                           >
                             <span className="truncate max-w-[200px] lg:max-w-[280px]">{movie.titulo}</span>
-                            <span className={`shrink-0 font-mono transition-all ${selectedMovie?.id === movie.id ? 'text-[var(--color-orange)]' : 'text-[var(--color-gray)]'
+                            <span style={{ fontFamily: "Plus Jakarta Sans" }} className={`shrink-0 font-mono transition-all ${selectedMovie?.id === movie.id ? 'text-[var(--color-orange)]' : 'text-[var(--color-gray)]'
                               }`}>
                               {movie.hora}h
                             </span>

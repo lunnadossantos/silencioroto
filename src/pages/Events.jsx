@@ -35,8 +35,7 @@ const Events = () => {
             className="text-base lg:text-lg text-[var(--color-gray)]"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
-            Encuentros, coloquios, talleres y debates que amplían la experiencia
-            del festival. El acceso será libre hasta completar aforo y se realizará por orden de llegada. Se recomienda acudir con al menos 15 minutos de antelación para facilitar el acceso a la sala.
+            Encuentros, coloquios, talleres y debates que amplían la experiencia del festival. El acceso será libre hasta completar aforo y se realizará por orden de llegada. Se recomienda acudir con al menos 15 minutos de antelación para facilitar el acceso a la sala.
           </p>
         </section>
 
