@@ -1,42 +1,44 @@
 # Silencio Roto
 
-**Festival de cine documental sobre crímenes reales · Málaga · 16–18 de octubre**
+**English** | [Español](README.es.md)
 
-Silencio Roto es la web de un festival de cine **ficticio**: tres días de proyecciones de documentales sobre casos reales de crimen, con coloquios, mesas redondas y actividades. El festival nace en nombre de las víctimas. No busca lo morboso, busca darles voz y que el público conozca lo que ocurrió.
+**A true-crime documentary film festival · Málaga, Spain · October 16–18**
 
-Proyecto final (TFM) del Máster en Diseño Web y Desarrollo Frontend. **Diseño y desarrollo propios**, de principio a fin.
+Silencio Roto ("Broken Silence") is the website for a **fictional** film festival: three days of screenings of documentaries about real criminal cases, with talks, panel discussions and activities. The festival is created in the name of the victims. It isn't about the morbid side of these stories. It's about giving the victims a voice and making sure people know what happened.
 
-🔗 **[Ver la web en vivo](https://silencioroto.vercel.app)**
+Final project of my Master's in Web Design and Frontend Development. **Designed and built by me**, from start to finish. The site content is in Spanish, since the festival is aimed at a Spanish audience.
 
-![Página del programa oficial de Silencio Roto](docs/preview-programa.jpg)
+🔗 **[See the live site](https://silencioroto.vercel.app)**
 
-## Qué se puede hacer en la web
+![Silencio Roto's official program page](docs/preview-programa.jpg)
 
-- **Consultar el programa oficial** filtrando las proyecciones por día.
-- **Ver la ficha de cada documental**: sinopsis, datos del caso, sede, horario y tráiler.
-- **Comprar entradas** con un flujo de compra en 4 pasos (selección, datos, resumen y pago). Incluye validación de formularios y formateo automático de la tarjeta. El pago es simulado.
-- **Seguir la cuenta atrás** hasta el inicio del festival.
-- **Descubrir las actividades**, el equipo y las preguntas frecuentes.
+## Features
 
-## Enfoque del proyecto
+- **Browse the official program**, filtering screenings by day.
+- **Read a detail page for each documentary**: synopsis, case facts, venue, schedule and trailer.
+- **Buy tickets** through a 4-step checkout flow (selection, personal details, summary and payment), with form validation and automatic card number formatting. The payment is simulated.
+- **Follow the countdown** to the start of the festival.
+- **Explore the activities**, the team and the FAQ.
 
-- **Usabilidad y accesibilidad para todos los públicos.** Probé la web con usuarios de perfiles distintos para comprobar que cualquiera llega a lo que busca (una película, una entrada, una sede) en pocos pasos.
-- **Realismo.** Aunque el festival es ficticio, quería que la web se sintiera como la de un evento real: programación, sedes, tipos de entrada y un proceso de compra completo.
-- **Identidad visual propia.** Diseñé la web en Figma antes de programarla. La paleta en negro, beige y naranja, la tipografía display y la fotografía en blanco y negro buscan un tono sobrio y respetuoso con el tema.
+## Approach
 
-## Tecnologías
+- **Usability and accessibility for every audience.** I tested the site with users of different profiles to make sure anyone can reach what they're looking for (a film, a ticket, a venue) in just a few steps.
+- **Realism.** The festival is fictional, but I wanted the site to feel like a real event's website: a full program, venues, ticket types and a complete checkout process.
+- **A distinct visual identity.** I designed the site in Figma before coding it. The black, beige and orange palette, the display typeface and the black-and-white photography aim for a sober tone that respects the subject.
+
+## Tech stack
 
 | | |
 |---|---|
 | **Framework** | React 19 + Vite |
-| **Estilos** | Tailwind CSS v4 |
-| **Navegación** | React Router 7 (rutas dinámicas por película y página 404) |
-| **Diseño** | Figma |
-| **Despliegue** | Vercel |
+| **Styling** | Tailwind CSS v4 |
+| **Routing** | React Router 7 (dynamic routes per film and a 404 page) |
+| **Design** | Figma |
+| **Deployment** | Vercel |
 
-## Ejecutarlo en local
+## Running it locally
 
-Necesitas [Node.js](https://nodejs.org) instalado.
+You need [Node.js](https://nodejs.org) installed.
 
 ```bash
 git clone git@github.com:lunnadossantos/silencioroto.git
@@ -45,24 +47,24 @@ npm install
 npm run dev
 ```
 
-La web se abrirá en `http://localhost:5173`.
+The site will be available at `http://localhost:5173`.
 
-## Estructura
+## Project structure
 
 ```
 src/
-├── components/   # Piezas reutilizables: Header, Footer, Card, Button…
-├── pages/        # Una página por ruta: Home, Programa, Película, Pago…
-├── data/         # Catálogo de películas y actividades
-└── assets/       # Imágenes y tipografías
+├── components/   # Reusable pieces: Header, Footer, Card, Button…
+├── pages/        # One page per route: Home, Program, Film, Checkout…
+├── data/         # Film and activity catalog
+└── assets/       # Images and fonts
 ```
 
-## Próximas mejoras
+## Next steps
 
-- Dividir el flujo de compra en componentes más pequeños, uno por paso.
-- Centralizar colores y tipografías como tokens de diseño en el tema de Tailwind.
-- Migrar el proyecto a TypeScript.
+- Split the checkout flow into smaller components, one per step.
+- Move colors and fonts into the Tailwind theme as design tokens.
+- Migrate the project to TypeScript.
 
-## Créditos
+## Credits
 
-Proyecto académico sin ánimo de lucro. Los documentales y los casos que se mencionan son reales; las imágenes pertenecen a sus respectivos autores.
+Non-profit academic project. The documentaries and cases featured are real; all images belong to their respective owners.
