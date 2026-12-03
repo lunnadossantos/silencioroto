@@ -21,7 +21,7 @@ const Category = () => {
         />
 
         <h1
-          className="absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-[var(--color-beige)] md:px-8 lg:px-40"
+          className="absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40"
           style={{ fontFamily: "Mirtha Display" }}
         >
           PROGRAMA OFICIAL
@@ -33,14 +33,14 @@ const Category = () => {
         {/* INTRO */}
         <section className="py-8 lg:py-12">
           <h2
-            className="text-[var(--color-orange)] mb-4 text-sm md:text-base"
+            className="text-orange mb-4 text-sm md:text-base"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             EDICIÓN 2026
           </h2>
 
           <p
-            className="text-base lg:text-lg text-[var(--color-gray)]"
+            className="text-base lg:text-lg text-gray"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             Selección de documentales que exploran casos reales de crimen, justicia y memoria. Todas las proyecciones se presentan en versión original.
@@ -49,7 +49,7 @@ const Category = () => {
 
         {/* SELECTOR DÍAS */}
         <section className="mb-12">
-          <div className="flex gap-10 justify-center md:gap-25 lg:gap-40 border-b border-[var(--color-gray)]">
+          <div className="flex gap-10 justify-center md:gap-25 lg:gap-40 border-b border-gray">
 
             {[
               { day: "16", label: "VIERNES 16" },
@@ -64,8 +64,8 @@ const Category = () => {
                 <span
                   className={` cursor-pointer text-sm lg:text-base uppercase transition-colors
             ${selectedDay === item.day
-                      ? "text-[var(--color-orange)]"
-                      : "text-[var(--color-gray)]"
+                      ? "text-orange"
+                      : "text-gray"
                     }
           `}
                   style={{ fontFamily: "Plus Jakarta Sans" }}

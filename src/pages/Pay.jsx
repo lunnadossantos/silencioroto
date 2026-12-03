@@ -214,7 +214,7 @@ const CheckoutPage = () => {
       {!isSuccess && (
         <section className="relative mb-20">
           <img src={reservaHero} alt="Entradas" className="w-full h-[220px] md:h-[320px] lg:h-[300px] object-cover" />
-          <h1 className="absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-[var(--color-beige)] md:px-8 lg:px-40" style={{ fontFamily: "Mirtha Display" }}>
+          <h1 className="absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40" style={{ fontFamily: "Mirtha Display" }}>
             RESERVA DE ENTRADAS
           </h1>
         </section>
@@ -224,11 +224,11 @@ const CheckoutPage = () => {
 
         {/* 2. MIGAS DE PAN */}
         {!isSuccess && (
-          <nav ref={stepsRef} className="flex gap-5 justify-center lg:gap-30 border-b border-[var(--color-gray)] px-4 py-2 mb-8 uppercase text-base lg:text-lg scroll-mt-6 ">
-            <span className={currentStep === 1 ? "text-[var(--color-orange)] " : "text-[var(--color-gray)]"}>Selección</span>
-            <span className={currentStep === 2 ? "text-[var(--color-orange)]" : "text-[var(--color-gray)]"}>Datos</span>
-            <span className={currentStep === 3 ? "text-[var(--color-orange)]" : "text-[var(--color-gray)]"}>Resumen</span>
-            <span className={currentStep === 4 ? "text-[var(--color-orange)]" : "text-[var(--color-gray)]"}>Pago</span>
+          <nav ref={stepsRef} className="flex gap-5 justify-center lg:gap-30 border-b border-gray px-4 py-2 mb-8 uppercase text-base lg:text-lg scroll-mt-6 ">
+            <span className={currentStep === 1 ? "text-orange " : "text-gray"}>Selección</span>
+            <span className={currentStep === 2 ? "text-orange" : "text-gray"}>Datos</span>
+            <span className={currentStep === 3 ? "text-orange" : "text-gray"}>Resumen</span>
+            <span className={currentStep === 4 ? "text-orange" : "text-gray"}>Pago</span>
           </nav>
         )}
 
@@ -238,7 +238,7 @@ const CheckoutPage = () => {
           {/* PANTALLA PASO FINAL: RESERVA COMPLETADA */}
           {isSuccess ? (
             <div className="text-center pt-10 pb-4 flex flex-col items-center justify-between min-h-[75vh] animate-fadeIn">
-              <h2 className="text-[var(--color-beige)] text-2xl lg:text-3xl tracking-widest uppercase mx-auto" style={{ fontFamily: "Mirtha Display" }}>
+              <h2 className="text-beige text-2xl lg:text-3xl tracking-widest uppercase mx-auto" style={{ fontFamily: "Mirtha Display" }}>
                 GRACIAS POR FORMAR PARTE DE SILENCIO ROTO
               </h2>
 
@@ -253,16 +253,16 @@ const CheckoutPage = () => {
               </div>
 
               <div className="flex flex-col gap-4 px-2">
-                <p style={{ fontFamily: "Plus Jakarta Sans" }} className="text-[var(--color-gray)] text-base">
+                <p style={{ fontFamily: "Plus Jakarta Sans" }} className="text-gray text-base">
                   Las entradas han sido enviadas al correo electrónico indicado durante el proceso de compra.
                 </p>
               </div>
 
               <div className="mt-6 mb-10 flex flex-col gap-1 font-sans">
-                <span className="text-[var(--color-orange)] text-sm uppercase font-semibold">
+                <span className="text-orange text-sm uppercase font-semibold">
                   REFERENCIA DE COMPRA
                 </span>
-                <span className="text-[var(--color-gray)] text-sm">
+                <span className="text-gray text-sm">
                   {orderReference || "SR-2026-153800"}
                 </span>
               </div>
@@ -282,19 +282,19 @@ const CheckoutPage = () => {
               {/* VISTA DEL PASO 1: SELECCIÓN */}
               {currentStep === 1 && (
                 <>
-                  <p className="text-base lg:text-lg lg:text-base text-[var(--color-gray)]"
+                  <p className="text-base lg:text-lg lg:text-base text-gray"
                     style={{ fontFamily: "Plus Jakarta Sans" }}>
                     Las entradas están sujetas a disponibilidad. Máximo 9 entradas por compra.
                   </p>
 
                   <div className="flex flex-col gap-3 font-sans" style={{ fontFamily: "Plus Jakarta Sans" }} >
-                    <h2 className="text-sm md:text-base lg:text-base text-[var(--color-orange)]"
+                    <h2 className="text-sm md:text-base lg:text-base text-orange"
                     >SELECCIONA EL TIPO DE ENTRADA</h2>
                     {['individual', 'diario', 'completo'].map((type) => (
                       <button
                         key={type}
                         onClick={() => handleTypeChange(type)}
-                        className={`cursor-pointer w-full py-3.5 border text-sm uppercase tracking-wider transition-all ${ticketType === type ? 'border-[var(--color-orange)] text-[var(--color-orange)] bg-[var(--color-orange)]/5' : 'border-[var(--color-gray)] text-[var(--color-gray)] hover:border-[var(--color-gray)]'
+                        className={`cursor-pointer w-full py-3.5 border text-sm uppercase tracking-wider transition-all ${ticketType === type ? 'border-orange text-orange bg-orange/5' : 'border-gray text-gray hover:border-gray'
                           }`}
                       >
                         Entrada {type === 'individual' ? 'individual' : type === 'diario' ? 'diario' : 'completa'}
@@ -304,12 +304,12 @@ const CheckoutPage = () => {
 
                   {(ticketType === 'individual' || ticketType === 'diario') && (
                     <div className="flex flex-col gap-3 font-sans" style={{ fontFamily: "Plus Jakarta Sans" }}>
-                      <h2 className="text-sm md:text-base lg:text-base text-[var(--color-orange)]">SELECCIONA UN DÍA</h2>
+                      <h2 className="text-sm md:text-base lg:text-base text-orange">SELECCIONA UN DÍA</h2>
                       {['viernes', 'sabado', 'domingo'].map((day) => (
                         <button
                           key={day}
                           onClick={() => handleDayChange(day)}
-                          className={`cursor-pointer w-full py-3.5 border text-sm tracking-wider transition-all ${selectedDay === day ? 'border-[var(--color-orange)] text-[var(--color-orange)] bg-[var(--color-orange)]/5' : 'border-[var(--color-gray)] text-[var(--color-gray)] hover:border-[var(--color-gray)]'}`}
+                          className={`cursor-pointer w-full py-3.5 border text-sm tracking-wider transition-all ${selectedDay === day ? 'border-orange text-orange bg-orange/5' : 'border-gray text-gray hover:border-gray'}`}
                         >
                           {day.charAt(0).toUpperCase() + day.slice(1)} {dayMapping[day]}
                         </button>
@@ -319,16 +319,16 @@ const CheckoutPage = () => {
 
                   {ticketType === 'individual' && selectedDay && (
                     <div className="flex flex-col gap-3 font-sans" style={{ fontFamily: "Plus Jakarta Sans" }}>
-                      <h2 className="text-sm md:text-base lg:text-base text-[var(--color-orange)]">SELECCIONA UNA PROYECCIÓN</h2>
+                      <h2 className="text-sm md:text-base lg:text-base text-orange">SELECCIONA UNA PROYECCIÓN</h2>
                       <div className="flex flex-col gap-2">
                         {filteredMovies.map((movie) => (
                           <button
                             key={movie.id}
                             onClick={() => setSelectedMovie(movie)}
-                            className={`cursor-pointer w-full py-3 px-4 border text-left text-s transition-all flex justify-between items-center ${selectedMovie?.id === movie.id ? 'border-[var(--color-orange)] text-[var(--color-orange)] bg-[var(--color-orange)]/5' : 'border-[var(--color-gray)] text-[var(--color-gray)] hover:border-[var(--color-gray)]'}`}
+                            className={`cursor-pointer w-full py-3 px-4 border text-left text-s transition-all flex justify-between items-center ${selectedMovie?.id === movie.id ? 'border-orange text-orange bg-orange/5' : 'border-gray text-gray hover:border-gray'}`}
                           >
                             <span className="truncate max-w-[200px] lg:max-w-[280px]">{movie.titulo}</span>
-                            <span style={{ fontFamily: "Plus Jakarta Sans" }} className={`shrink-0 font-mono transition-all ${selectedMovie?.id === movie.id ? 'text-[var(--color-orange)]' : 'text-[var(--color-gray)]'
+                            <span style={{ fontFamily: "Plus Jakarta Sans" }} className={`shrink-0 font-mono transition-all ${selectedMovie?.id === movie.id ? 'text-orange' : 'text-gray'
                               }`}>
                               {movie.hora}h
                             </span>
@@ -341,9 +341,9 @@ const CheckoutPage = () => {
                   {isSelectionComplete && (
                     <div className="flex flex-col gap-6 mt-2" style={{ fontFamily: "Plus Jakarta Sans" }}>
                       <div className="flex flex-col gap-3">
-                        <h2 className="text-[var(--color-orange)] text-sm uppercase">SELECCIONA LA CANTIDAD DE ENTRADAS</h2>
+                        <h2 className="text-orange text-sm uppercase">SELECCIONA LA CANTIDAD DE ENTRADAS</h2>
                         <div className="flex items-center justify-between p-2">
-                          <span className="text-sm text-[var(--color-gray)]">Cantidad de entradas</span>
+                          <span className="text-sm text-gray">Cantidad de entradas</span>
                           <div className="flex items-center gap-2">
                             <button
                               type="button"
@@ -355,7 +355,7 @@ const CheckoutPage = () => {
                               <img src={minus} alt="Menos" className="w-6 h-6 select-none cursor-pointer" />
                             </button>
 
-                            <span className="text-sm w-6 text-center block text-[var(--color-gray)]">
+                            <span className="text-sm w-6 text-center block text-gray">
                               {quantity}
                             </span>
 
@@ -372,10 +372,10 @@ const CheckoutPage = () => {
                         </div>
                       </div>
 
-                      <div className="border border-[var(--color-gray)] p-4 flex flex-col gap-2 mb-4">
-                        <h3 className="text-[var(--color-orange)] text-s tracking-wider uppercase">RESUMEN</h3>
-                        <div className="flex justify-between items-center text-xs text-[var(--color-gray)]">
-                          <span className="text-[var(--color-orange)]">{quantity} x {getTicketLabel()}</span>
+                      <div className="border border-gray p-4 flex flex-col gap-2 mb-4">
+                        <h3 className="text-orange text-s tracking-wider uppercase">RESUMEN</h3>
+                        <div className="flex justify-between items-center text-xs text-gray">
+                          <span className="text-orange">{quantity} x {getTicketLabel()}</span>
                           <span>{PRICES[ticketType] * quantity} € / I.V.A Incluido</span>
                         </div>
                       </div>
@@ -393,10 +393,10 @@ const CheckoutPage = () => {
               {/* VISTA DEL PASO 2: DATOS DEL PAGADOR */}
               {currentStep === 2 && (
                 <form style={{ fontFamily: "Plus Jakarta Sans" }} onSubmit={handleNextStepTwo} className="flex flex-col gap-7">
-                  <h2 className="text-base lg:text-lg lg:text-base text-[var(--color-gray)]">Rellene los datos para recibir sus entradas y gestionar la compra. Las entradas se enviarán al correo electrónico indicado.</h2>
+                  <h2 className="text-base lg:text-lg lg:text-base text-gray">Rellene los datos para recibir sus entradas y gestionar la compra. Las entradas se enviarán al correo electrónico indicado.</h2>
                   {['nombre', 'apellidos', 'email', 'confirmEmail'].map((field) => (
                     <div key={field} className="flex flex-col gap-1.5">
-                      <label className="text-xs uppercase text-[var(--color-orange)] tracking-wider">
+                      <label className="text-xs uppercase text-orange tracking-wider">
                         {field === 'confirmEmail' ? 'Repetir Correo Electrónico' : field === 'email' ? 'Correo Electrónico' : field}
                       </label>
                       <input
@@ -404,14 +404,14 @@ const CheckoutPage = () => {
                         name={field}
                         value={formData[field]}
                         onChange={handleInputChange}
-                        className={`w-full bg-transparent border py-2.5 px-3 text-sm focus:outline-none transition-all text-[var(--color-gray)] ${errors[field] ? 'border-red-600' : 'border-[var(--color-gray)] focus:border-[var(--color-orange)]'}`}
+                        className={`w-full bg-transparent border py-2.5 px-3 text-sm focus:outline-none transition-all text-gray ${errors[field] ? 'border-red-600' : 'border-gray focus:border-orange'}`}
                       />
                       {errors[field] && <span className="text-red-600 text-sm ">{errors[field]}</span>}
                     </div>
                   ))}
                   <div className="flex items-start gap-3 mt-2">
-                    <input type="checkbox" id="newsletter" name="newsletter" checked={formData.newsletter} onChange={handleInputChange} className="mt-0.5 accent-[var(--color-orange)] border-[var(--color-gray)] bg-transparent rounded" />
-                    <label htmlFor="newsletter" className="text-xs text-[var(--color-gray)] leading-tight cursor-pointer select-none">Quiero suscribirme a la newsletter para recibir novedades del festival.</label>
+                    <input type="checkbox" id="newsletter" name="newsletter" checked={formData.newsletter} onChange={handleInputChange} className="mt-0.5 accent-orange border-gray bg-transparent rounded" />
+                    <label htmlFor="newsletter" className="text-xs text-gray leading-tight cursor-pointer select-none">Quiero suscribirme a la newsletter para recibir novedades del festival.</label>
                   </div>
                   <div className="flex flex-col gap-3 mt-4">
                     <Button
@@ -423,7 +423,7 @@ const CheckoutPage = () => {
                       text="CONFIRMAR"
                       variant="primary"
                     />
-                    <button type="button" onClick={() => changeStepAndScroll(1)} className="text-xs text-[var(--color-gray)] underline text-center">Volver al paso anterior</button>
+                    <button type="button" onClick={() => changeStepAndScroll(1)} className="text-xs text-gray underline text-center">Volver al paso anterior</button>
                   </div>
                 </form>
               )}
@@ -431,14 +431,14 @@ const CheckoutPage = () => {
               {/* VISTA DEL PASO 3: RESUMEN DE COMPRA */}
               {currentStep === 3 && (
                 <div style={{ fontFamily: "Plus Jakarta Sans" }} className="flex flex-col gap-6">
-                  <p className="text-base lg:text-lg lg:text-base text-[var(--color-gray)]">Revise que toda la información a continuación es correcta para proceder al pago.</p>
+                  <p className="text-base lg:text-lg lg:text-base text-gray">Revise que toda la información a continuación es correcta para proceder al pago.</p>
                   <div className="flex flex-col">
-                    <div className="flex justify-between items-center py-4 border-b border-[var(--color-gray)] text-sm"><span className="text-[var(--color-orange)] uppercase tracking-wider">Tipo Entrada</span><span className="text-[var(--color-gray)]">{getTicketLabel()}</span></div>
-                    <div className="flex justify-between items-center py-4 border-b border-[var(--color-gray)] text-sm"><span className="text-[var(--color-orange)] uppercase tracking-wider">Fecha y Hora</span><span className="text-[var(--color-gray)]">{getFormattedDate()} {selectedMovie && `· ${selectedMovie.hora}h`}</span></div>
-                    {ticketType === 'individual' && selectedMovie && (<div className="flex justify-between items-center py-4 border-b border-[var(--color-gray)] text-sm"><span className="text-[var(--color-orange)] uppercase tracking-wider">Proyección</span><span className="text-[var(--color-gray)] truncate max-w-[180px]">{selectedMovie.titulo}</span></div>)}
-                    <div className="flex justify-between items-center py-4 border-b border-[var(--color-gray)] text-sm"><span className="text-[var(--color-orange)] uppercase tracking-wider">Cantidad de Entradas</span><span className="text-[var(--color-gray)]">{quantity}</span></div>
-                    <div className="flex justify-between items-center py-4 border-b border-[var(--color-gray)] text-sm"><span className="text-[var(--color-orange)] uppercase tracking-wider">Contacto</span><span className="text-[var(--color-gray)] truncate max-w-[240px]">{formData.email}</span></div>
-                    <div className="flex justify-between items-center py-4 border-b border-[var(--color-gray)] text-sm"><span className="text-[var(--color-orange)] uppercase tracking-wider">Total</span><span className="text-[var(--color-gray)] ">{PRICES[ticketType] * quantity} € / I.V.A. Incluido</span></div>
+                    <div className="flex justify-between items-center py-4 border-b border-gray text-sm"><span className="text-orange uppercase tracking-wider">Tipo Entrada</span><span className="text-gray">{getTicketLabel()}</span></div>
+                    <div className="flex justify-between items-center py-4 border-b border-gray text-sm"><span className="text-orange uppercase tracking-wider">Fecha y Hora</span><span className="text-gray">{getFormattedDate()} {selectedMovie && `· ${selectedMovie.hora}h`}</span></div>
+                    {ticketType === 'individual' && selectedMovie && (<div className="flex justify-between items-center py-4 border-b border-gray text-sm"><span className="text-orange uppercase tracking-wider">Proyección</span><span className="text-gray truncate max-w-[180px]">{selectedMovie.titulo}</span></div>)}
+                    <div className="flex justify-between items-center py-4 border-b border-gray text-sm"><span className="text-orange uppercase tracking-wider">Cantidad de Entradas</span><span className="text-gray">{quantity}</span></div>
+                    <div className="flex justify-between items-center py-4 border-b border-gray text-sm"><span className="text-orange uppercase tracking-wider">Contacto</span><span className="text-gray truncate max-w-[240px]">{formData.email}</span></div>
+                    <div className="flex justify-between items-center py-4 border-b border-gray text-sm"><span className="text-orange uppercase tracking-wider">Total</span><span className="text-gray ">{PRICES[ticketType] * quantity} € / I.V.A. Incluido</span></div>
                   </div>
                   <div className="flex flex-col gap-3 mt-4">
                     <Button
@@ -446,7 +446,7 @@ const CheckoutPage = () => {
                       text="CONFIRMAR"
                       variant="primary"
                     />
-                    <button type="button" onClick={() => changeStepAndScroll(2)} className="text-xs text-[var(--color-gray)] underline text-center">Volver a corregir datos</button>
+                    <button type="button" onClick={() => changeStepAndScroll(2)} className="text-xs text-gray underline text-center">Volver a corregir datos</button>
                   </div>
                 </div>
               )}
@@ -454,18 +454,18 @@ const CheckoutPage = () => {
               {/* VISTA DEL PASO 4: PAGO */}
               {currentStep === 4 && (
                 <div className="flex flex-col gap-6" style={{ fontFamily: "Plus Jakarta Sans" }}>
-                  <p className="text-base lg:text-lg lg:text-base text-[var(--color-gray)]">
+                  <p className="text-base lg:text-lg lg:text-base text-gray">
                     Su reserva está casi lista. Finalice el proceso de pago para confirmar las entradas.
                   </p>
 
                   <form onSubmit={handlePaymentSubmit} className="flex flex-col gap-5">
-                    <div className="border border-[var(--color-orange)] p-5 flex flex-col gap-4">
-                      <h3 className="text-[var(--color-orange)] text-center text-sm tracking-widest uppercase mb-1">
+                    <div className="border border-orange p-5 flex flex-col gap-4">
+                      <h3 className="text-orange text-center text-sm tracking-widest uppercase mb-1">
                         TARJETA BANCARIA
                       </h3>
 
                       <div className="flex flex-col gap-1">
-                        <label className="text-sm text-[var(--color-orange)] font-medium">Número de tarjeta</label>
+                        <label className="text-sm text-orange font-medium">Número de tarjeta</label>
                         <input
                           type="text"
                           name="cardNumber"
@@ -473,13 +473,13 @@ const CheckoutPage = () => {
                           value={paymentData.cardNumber}
                           onChange={handlePaymentChange}
                           disabled={isProcessing}
-                          className={`w-full bg-black border py-2 px-3 text-sm tracking-widest focus:outline-none focus:border-[var(--color-orange)] text-white ${paymentErrors.cardNumber ? 'border-red-600' : 'border-[var(--color-gray)]'}`}
+                          className={`w-full bg-black border py-2 px-3 text-sm tracking-widest focus:outline-none focus:border-orange text-white ${paymentErrors.cardNumber ? 'border-red-600' : 'border-gray'}`}
                         />
                         {paymentErrors.cardNumber && <span className="text-red-600 text-[10px]">{paymentErrors.cardNumber}</span>}
                       </div>
 
                       <div className="flex flex-col gap-1">
-                        <label className="text-sm text-[var(--color-orange)] font-medium">MM/AA</label>
+                        <label className="text-sm text-orange font-medium">MM/AA</label>
                         <input
                           type="text"
                           name="expiryDate"
@@ -487,13 +487,13 @@ const CheckoutPage = () => {
                           value={paymentData.expiryDate}
                           onChange={handlePaymentChange}
                           disabled={isProcessing}
-                          className={`w-full bg-black border py-2 px-3 text-sm focus:outline-none focus:border-[var(--color-orange)] text-white ${paymentErrors.expiryDate ? 'border-red-600' : 'border-[var(--color-gray)]'}`}
+                          className={`w-full bg-black border py-2 px-3 text-sm focus:outline-none focus:border-orange text-white ${paymentErrors.expiryDate ? 'border-red-600' : 'border-gray'}`}
                         />
                         {paymentErrors.expiryDate && <span className="text-red-600 text-[10px]">{paymentErrors.expiryDate}</span>}
                       </div>
 
                       <div className="flex flex-col gap-1">
-                        <label className="text-sm text-[var(--color-orange)] font-medium">CVV</label>
+                        <label className="text-sm text-orange font-medium">CVV</label>
                         <input
                           type="password"
                           name="cvv"
@@ -501,30 +501,30 @@ const CheckoutPage = () => {
                           value={paymentData.cvv}
                           onChange={handlePaymentChange}
                           disabled={isProcessing}
-                          className={`w-full bg-black border py-2 px-3 text-sm focus:outline-none focus:border-[var(--color-orange)] text-white ${paymentErrors.cvv ? 'border-red-600' : 'border-[var(--color-gray)]'}`}
+                          className={`w-full bg-black border py-2 px-3 text-sm focus:outline-none focus:border-orange text-white ${paymentErrors.cvv ? 'border-red-600' : 'border-gray'}`}
                         />
                         {paymentErrors.cvv && <span className="text-red-600 text-[10px]">{paymentErrors.cvv}</span>}
                       </div>
 
                       <div className="flex flex-col gap-1">
-                        <label className="text-sm text-[var(--color-orange)] font-medium">Nombre del titular</label>
+                        <label className="text-sm text-orange font-medium">Nombre del titular</label>
                         <input
                           type="text"
                           name="cardName"
                           value={paymentData.cardName}
                           onChange={handlePaymentChange}
                           disabled={isProcessing}
-                          className={`w-full bg-black border py-2 px-3 text-sm focus:outline-none focus:border-[var(--color-orange)] text-white ${paymentErrors.cardName ? 'border-red-600' : 'border-[var(--color-gray)]'}`}
+                          className={`w-full bg-black border py-2 px-3 text-sm focus:outline-none focus:border-orange text-white ${paymentErrors.cardName ? 'border-red-600' : 'border-gray'}`}
                         />
                         {paymentErrors.cardName && <span className="text-red-600 text-[10px]">{paymentErrors.cardName}</span>}
                       </div>
                     </div>
 
                     <div className="flex flex-col gap-6">
-                      <button type="button" className="w-full py-3.5 border border-[var(--color-gray)] bg-transparent text-[var(--color-gray)] text-xs tracking-widest uppercase font-semibold hover:border-[var(--color-gray)] transition-colors">
+                      <button type="button" className="w-full py-3.5 border border-gray bg-transparent text-gray text-xs tracking-widest uppercase font-semibold hover:border-gray transition-colors">
                         PAYPAL
                       </button>
-                      <button type="button" className="w-full py-3.5 border border-[var(--color-gray)] bg-transparent text-[var(--color-gray)] text-xs tracking-widest uppercase font-semibold hover:border-[var(--color-gray)] transition-colors">
+                      <button type="button" className="w-full py-3.5 border border-gray bg-transparent text-gray text-xs tracking-widest uppercase font-semibold hover:border-gray transition-colors">
                         APPLE PAY
                       </button>
                     </div>
@@ -551,7 +551,7 @@ const CheckoutPage = () => {
                       />
 
                       {!isProcessing && (
-                        <button type="button" onClick={() => changeStepAndScroll(3)} className="text-xs text-[var(--color-gray)] underline text-center">
+                        <button type="button" onClick={() => changeStepAndScroll(3)} className="text-xs text-gray underline text-center">
                           Volver al resumen
                         </button>
                       )}

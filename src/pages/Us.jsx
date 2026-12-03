@@ -40,7 +40,7 @@ function Nosotros() {
   ];
 
   return (
-    <div className="bg-black min-h-screen text-[var(--color-beige)]">
+    <div className="bg-black min-h-screen text-beige">
       <div>
         {/* Hero */}
         <section className="relative mb-6">
@@ -51,7 +51,7 @@ function Nosotros() {
           />
 
           <h1
-            className="absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-[var(--color-beige)] md:px-8 lg:px-40"
+            className="absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40"
             style={{ fontFamily: "Mirtha Display" }}
           >
             SOBRE NOSOTROS
@@ -61,7 +61,7 @@ function Nosotros() {
         <div className="mx-auto px-6 md:px-8 lg:px-40">
           <section className="py-8 lg:py-12">
             <p 
-              className="text-base lg:text-lg text-[var(--color-gray)]"
+              className="text-base lg:text-lg text-gray"
               style={{ fontFamily: "Plus Jakarta Sans" }}
             >
               Silencio Roto es el resultado del trabajo de cinco personas unidas por un interés común: el cine documental, las historias reales y el poder de las narrativas para generar reflexión.
@@ -69,7 +69,7 @@ function Nosotros() {
           </section>
 
           <section className="pt-6 pb-16 flex flex-col gap-12">
-            <h2 className="text-[var(--color-orange)] text-xs uppercase tracking-[0.2em] font-semibold font-sans">
+            <h2 className="text-orange text-xs uppercase tracking-[0.2em] font-semibold font-sans">
               // EL EQUIPO DETRÁS DEL FESTIVAL
             </h2>
 
@@ -77,12 +77,12 @@ function Nosotros() {
               {teamMembers.map((member, index) => (
                 <article 
                   key={member.name}
-                  className="group relative border-b border-[var(--color-gray)]/20 py-10 lg:py-14 flex flex-col md:grid md:grid-cols-12 gap-4 md:gap-8 hover:bg-[var(--color-gray)]/5 transition-all duration-300 px-4 -mx-4 rounded"
+                  className="group relative border-b border-gray/20 py-10 lg:py-14 flex flex-col md:grid md:grid-cols-12 gap-4 md:gap-8 hover:bg-gray/5 transition-all duration-300 px-4 -mx-4 rounded"
                 >
                   {/* Número identificativo con fuente display */}
                   <div className="md:col-span-2 flex items-start">
                     <span 
-                      className="text-4xl md:text-5xl lg:text-6xl text-[var(--color-orange)]"
+                      className="text-4xl md:text-5xl lg:text-6xl text-orange"
                       style={{ fontFamily: "Mirtha Display" }}
                     >
                       {member.id}
@@ -92,13 +92,13 @@ function Nosotros() {
                   {/* Nombre y Cargo */}
                   <div className="md:col-span-4 flex flex-col justify-start">
                     <h3
-                      className="text-[var(--color-beige)] text-3xl lg:text-4xl tracking-wide uppercase mb-1"
+                      className="text-beige text-3xl lg:text-4xl tracking-wide uppercase mb-1"
                       style={{ fontFamily: "Mirtha Display" }}
                     >
                       {member.name}
                     </h3>
                     <p
-                      className="text-[var(--color-orange)] font-mono text-xs tracking-widest uppercase font-semibold"
+                      className="text-orange font-mono text-xs tracking-widest uppercase font-semibold"
                       style={{ fontFamily: "Plus Jakarta Sans" }}
                     >
                       {member.role}
@@ -108,7 +108,7 @@ function Nosotros() {
                   {/* Descripción */}
                   <div className="md:col-span-6 flex items-center mt-2 md:mt-0">
                     <p
-                      className="text-[var(--color-gray)] text-base lg:text-lg leading-relaxed opacity-90 "
+                      className="text-gray text-base lg:text-lg leading-relaxed opacity-90 "
                       style={{ fontFamily: "Plus Jakarta Sans" }}
                     >
                       {member.description}
