@@ -139,6 +139,7 @@ const Article = () => {
           <img
             src={fotoCaso}
             alt={protagonista}
+            loading="lazy"
             className=" w-full"
           />
 
@@ -189,6 +190,7 @@ const Article = () => {
             <iframe
               src={trailer}
               title={titulo}
+              loading="lazy"
               className="w-full h-full"
               allowFullScreen
             />
