@@ -1,6 +1,7 @@
 import ticketsHero from "../assets/img/hero-entradas.webp";
 import { useNavigate } from 'react-router-dom';
-import Button from '../components/Button'
+import Button from '../components/Button';
+import PageHero from "../components/PageHero";
 
 const TicketCards = () => {
 
@@ -46,19 +47,8 @@ const TicketCards = () => {
 
   return (
     <div className="bg-black min-h-screen">
-      <section className="relative mb-6">
-        <img
-          src={ticketsHero}
-          alt="Preguntas frecuentes"
-          className="w-full h-[220px] md:h-[320px] lg:h-[300px] object-cover"
-        />
+      <PageHero image={ticketsHero} title="ENTRADAS" />
 
-        <h1
-          className="font-display absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40"
-        >
-          ENTRADAS
-        </h1>
-      </section>
       <div className="mx-auto px-6 md:px-8 lg:px-40">
         {/* Intro */}
         <section className="py-8 lg:py-12">

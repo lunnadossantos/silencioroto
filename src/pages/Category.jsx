@@ -2,6 +2,7 @@ import { useState } from "react";
 import Card from "../components/Card";
 import { CATALOGO_PELIS } from "../data/movies";
 import heroProgram from "../assets/img/hero-program.webp";
+import PageHero from "../components/PageHero";
 
 const Category = () => {
   const [selectedDay, setSelectedDay] = useState("16");
@@ -13,19 +14,7 @@ const Category = () => {
   return (
     <div>
       {/* HERO */}
-      <section className="relative mb-6">
-        <img
-          src={heroProgram}
-          alt="Programa oficial"
-          className="w-full h-[220px] md:h-[320px] lg:h-[300px] object-cover"
-        />
-
-        <h1
-          className="font-display absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40"
-        >
-          PROGRAMA OFICIAL
-        </h1>
-      </section>
+      <PageHero image={heroProgram} title="PROGRAMA OFICIAL" />
 
       <div className="px-6 md:px-8 lg:px-40">
 
