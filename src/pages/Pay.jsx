@@ -208,7 +208,7 @@ const CheckoutPage = () => {
   };
 
   return (
-    <main className="bg-black min-h-screen pb-20 ">
+    <div className="bg-black min-h-screen pb-20 ">
 
       {/* 1. HERO */}
       {!isSuccess && (
@@ -563,7 +563,7 @@ const CheckoutPage = () => {
           )}
         </div>
       </div>
-    </main>
+    </div>
   );
 };
 

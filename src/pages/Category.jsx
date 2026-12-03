@@ -11,7 +11,7 @@ const Category = () => {
   );
 
   return (
-    <main>
+    <div>
       {/* HERO */}
       <section className="relative mb-6">
         <img
@@ -94,7 +94,7 @@ const Category = () => {
         </section>
 
       </div>
-    </main>
+    </div>
   );
 };
 

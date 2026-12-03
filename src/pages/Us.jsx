@@ -40,7 +40,7 @@ function Nosotros() {
   ];
 
   return (
-    <main className="bg-black min-h-screen text-[var(--color-beige)]">
+    <div className="bg-black min-h-screen text-[var(--color-beige)]">
       <div>
         {/* Hero */}
         <section className="relative mb-6">
@@ -120,7 +120,7 @@ function Nosotros() {
           </section>
         </div>
       </div>
-    </main>
+    </div>
   );
 }
 
