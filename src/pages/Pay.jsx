@@ -6,6 +6,7 @@ import reservaHero from "../assets/img/hero-reserva.webp";
 import minus from "../assets/img/minus-tickets.svg";
 import plus from "../assets/img/plus-tickets.svg";
 import Button from '../components/Button'
+import PageHero from "../components/PageHero";
 import check from "../assets/img/pay-check.svg";
 
 const CheckoutPage = () => {
@@ -212,12 +213,9 @@ const CheckoutPage = () => {
 
       {/* 1. HERO */}
       {!isSuccess && (
-        <section className="relative mb-20">
-          <img src={reservaHero} alt="Entradas" className="w-full h-[220px] md:h-[320px] lg:h-[300px] object-cover" />
-          <h1 className="font-display absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40">
-            RESERVA DE ENTRADAS
-          </h1>
-        </section>
+        <div className="mb-20">
+          <PageHero image={reservaHero} title="RESERVA DE ENTRADAS" />
+        </div>
       )}
 
       <div className="px-6">

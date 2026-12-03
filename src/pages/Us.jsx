@@ -1,4 +1,5 @@
 import teamHero from "../assets/img/hero-team.webp";
+import PageHero from "../components/PageHero";
 
 function Nosotros() {
   const teamMembers = [
@@ -43,19 +44,7 @@ function Nosotros() {
     <div className="bg-black min-h-screen text-beige">
       <div>
         {/* Hero */}
-        <section className="relative mb-6">
-          <img
-            src={teamHero}
-            alt="Equipo Silencio Roto"
-            className="w-full h-[220px] md:h-[320px] lg:h-[300px] object-cover object-[center_40%]"
-          />
-
-          <h1
-            className="font-display absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40"
-          >
-            SOBRE NOSOTROS
-          </h1>
-        </section>
+        <PageHero image={teamHero} title="SOBRE NOSOTROS" imagePosition="center 40%" />
 
         <div className="mx-auto px-6 md:px-8 lg:px-40">
           <section className="py-8 lg:py-12">
