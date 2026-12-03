@@ -55,7 +55,7 @@ function Footer() {
   };
 
   return (
-    <footer className="bg-[var(--color-orange)] text-black px-6 py-8 flex flex-col gap-6 md:px-10 lg:px-16 lg:py-12">
+    <footer className="bg-orange text-black px-6 py-8 flex flex-col gap-6 md:px-10 lg:px-16 lg:py-12">
 
       {/* Parte superior */}
       <div className="flex flex-col gap-10 lg:flex-row lg:justify-between">

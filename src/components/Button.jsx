@@ -3,11 +3,11 @@ import { Link } from 'react-router-dom';
 
 const Button = ({text, variant, to, ...props}) => {
 
-  const baseStyles = "block w-full text-center cursor-pointer text-[var(--color-beige)] py-3 text-4xl transition-all hover:bg-[var(--color-beige)] hover:text-black" ;
+  const baseStyles = "block w-full text-center cursor-pointer text-beige py-3 text-4xl transition-all hover:bg-beige hover:text-black" ;
 
   const variantStyles = {
-    primary: 'bg-[var(--color-orange)]',
-    secondary: 'bg-black border border-[var(--color-beige)] ',
+    primary: 'bg-orange',
+    secondary: 'bg-black border border-beige ',
     newsletter : 'bg-black'
   }
 

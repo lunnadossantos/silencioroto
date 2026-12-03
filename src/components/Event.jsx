@@ -12,7 +12,7 @@ function EventCard({ info }) {
   return (
     
     
-    <article className="w-full border border-[var(--color-beige)] bg-black flex flex-col">
+    <article className="w-full border border-beige bg-black flex flex-col">
 
       {/* Imagen */}
       <img
@@ -27,14 +27,14 @@ function EventCard({ info }) {
         {/* Nombre + profesión */}
         <div className="flex flex-col gap-4 mb-4">
           <h2
-            className="text-[var(--color-beige)] text-3xl"
+            className="text-beige text-3xl"
             style={{ fontFamily: "Mirtha Display" }}
           >
             {invitado}
           </h2>
 
           <p
-            className="text-[var(--color-orange)]"
+            className="text-orange"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             {profesion}
@@ -44,7 +44,7 @@ function EventCard({ info }) {
         {/* Descripción */}
         <p
           className="
-            text-[var(--color-gray)]
+            text-gray
             flex-1 min-h-[100px]
             min-[650px]:min-h-[150px]
             min-xl:min-h-[100px]
