@@ -63,6 +63,7 @@ const Home = () => {
         <div className="w-full h-[calc(100dvh)] -mt-[55px] flex flex-col overflow-hidden">
 
           <section className="relative w-full h-full min-h-0">
+            <h1 className="sr-only">Silencio Roto, festival de cine documental</h1>
             <img
               src={heroHome}
               alt="Silencio Roto Festival"
