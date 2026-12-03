@@ -61,7 +61,7 @@ function Nosotros() {
             </h2>
 
             <div className="flex flex-col w-full">
-              {teamMembers.map((member, index) => (
+              {teamMembers.map((member) => (
                 <article 
                   key={member.name}
                   className="group relative border-b border-gray/20 py-10 lg:py-14 flex flex-col md:grid md:grid-cols-12 gap-4 md:gap-8 hover:bg-gray/5 transition-all duration-300 px-4 -mx-4 rounded"
