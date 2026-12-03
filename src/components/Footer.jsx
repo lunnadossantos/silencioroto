@@ -70,13 +70,14 @@ function Footer() {
           <form onSubmit={handleSuscripcion} className="flex flex-col gap-2">
             <input
               type="text"
+              aria-label="Correo electrónico"
               value={email}
               onChange={(e) => {
                 setEmail(e.target.value);
                 if (error) setError(""); // Limpia el texto de error mientras el usuario escribe de nuevo
               }}
               placeholder="Correo electrónico"
-              className={`bg-black/[25%] border px-3 py-3 text-sm text-black placeholder-black/60 outline-none transition-colors duration-300 ${
+              className={`bg-transparent border px-3 py-3 text-sm text-black placeholder-black outline-none transition-colors duration-300 ${
                 error ? "border-black bg-black" : "border-black"
               }`}
             />

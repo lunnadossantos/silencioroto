@@ -69,9 +69,9 @@ const TicketCards = () => {
             >
               {/* 1. Contenido Superior (Título, Descripción y Checklists) */}
               <div className="px-6 md:px-7 flex-grow">
-                <h3 className="text-orange tracking-wider mb-4 uppercase">
+                <h2 className="text-orange tracking-wider mb-4 uppercase">
                   {ticket.titulo}
-                </h3>
+                </h2>
 
                 <p className="text-beige text-sm mb-6 sm:min-h-[40px]">
                   {ticket.descripcion}

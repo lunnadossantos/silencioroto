@@ -393,12 +393,12 @@ const CheckoutPage = () => {
                   <h2 className="text-base lg:text-lg lg:text-base text-gray">Rellene los datos para recibir sus entradas y gestionar la compra. Las entradas se enviarán al correo electrónico indicado.</h2>
                   {['nombre', 'apellidos', 'email', 'confirmEmail'].map((field) => (
                     <div key={field} className="flex flex-col gap-1.5">
-                      <label className="text-xs uppercase text-orange tracking-wider">
+                      <label htmlFor={field} className="text-xs uppercase text-orange tracking-wider">
                         {field === 'confirmEmail' ? 'Repetir Correo Electrónico' : field === 'email' ? 'Correo Electrónico' : field}
                       </label>
                       <input
                         type={field.toLowerCase().includes('email') ? 'email' : 'text'}
-                        name={field}
+                        id={field} name={field}
                         value={formData[field]}
                         onChange={handleInputChange}
                         className={`w-full bg-transparent border py-2.5 px-3 text-sm focus:outline-none transition-all text-gray ${errors[field] ? 'border-red-600' : 'border-gray focus:border-orange'}`}
@@ -462,10 +462,10 @@ const CheckoutPage = () => {
                       </h3>
 
                       <div className="flex flex-col gap-1">
-                        <label className="text-sm text-orange font-medium">Número de tarjeta</label>
+                        <label htmlFor="cardNumber" className="text-sm text-orange font-medium">Número de tarjeta</label>
                         <input
                           type="text"
-                          name="cardNumber"
+                          id="cardNumber" name="cardNumber"
                           placeholder="0000 0000 0000 0000"
                           value={paymentData.cardNumber}
                           onChange={handlePaymentChange}
@@ -476,10 +476,10 @@ const CheckoutPage = () => {
                       </div>
 
                       <div className="flex flex-col gap-1">
-                        <label className="text-sm text-orange font-medium">MM/AA</label>
+                        <label htmlFor="expiryDate" className="text-sm text-orange font-medium">MM/AA</label>
                         <input
                           type="text"
-                          name="expiryDate"
+                          id="expiryDate" name="expiryDate"
                           placeholder="MM/AA"
                           value={paymentData.expiryDate}
                           onChange={handlePaymentChange}
@@ -490,10 +490,10 @@ const CheckoutPage = () => {
                       </div>
 
                       <div className="flex flex-col gap-1">
-                        <label className="text-sm text-orange font-medium">CVV</label>
+                        <label htmlFor="cvv" className="text-sm text-orange font-medium">CVV</label>
                         <input
                           type="password"
-                          name="cvv"
+                          id="cvv" name="cvv"
                           placeholder="•••"
                           value={paymentData.cvv}
                           onChange={handlePaymentChange}
@@ -504,10 +504,10 @@ const CheckoutPage = () => {
                       </div>
 
                       <div className="flex flex-col gap-1">
-                        <label className="text-sm text-orange font-medium">Nombre del titular</label>
+                        <label htmlFor="cardName" className="text-sm text-orange font-medium">Nombre del titular</label>
                         <input
                           type="text"
-                          name="cardName"
+                          id="cardName" name="cardName"
                           value={paymentData.cardName}
                           onChange={handlePaymentChange}
                           disabled={isProcessing}
