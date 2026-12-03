@@ -17,6 +17,7 @@ function EventCard({ info }) {
       <img
         src={imagen}
         alt={invitado}
+        loading="lazy"
         className="w-full h-[200px] object-cover p-2"
       />
 

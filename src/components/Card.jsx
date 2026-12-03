@@ -23,6 +23,7 @@ function Card({ info }) {
             <img
               src={imagen}
               alt={titulo}
+              loading="lazy"
               className="w-full h-full object-cover"
             />
           </div>
