@@ -2,7 +2,7 @@
 
 **English** | [Español](README.es.md)
 
-**A true-crime documentary film festival · Málaga, Spain · October 16–18**
+**A true-crime documentary film festival · Málaga, Spain · October 15–17**
 
 Silencio Roto ("Broken Silence") is the website for a **fictional** film festival: three days of screenings of documentaries about real criminal cases, with talks, panel discussions and activities. The festival is created in the name of the victims. It isn't about the morbid side of these stories. It's about giving the victims a voice and making sure people know what happened.
 

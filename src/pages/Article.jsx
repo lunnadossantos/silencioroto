@@ -14,9 +14,9 @@ const Article = () => {
   const { titulo, imagen, pais, creacion, direccion, proyeccion, hora, lugar, sinopsis, protagonista, ciudad, años, ejes, trailer, fotoCaso, descripcionFotoCaso, imagePosition } = pelicula;
 
   const getDayKey = (proyeccionStr) => {
-    if (proyeccionStr === '16/10') return 'viernes';
-    if (proyeccionStr === '17/10') return 'sabado';
-    if (proyeccionStr === '18/10') return 'domingo';
+    if (proyeccionStr === '15/10') return 'viernes';
+    if (proyeccionStr === '16/10') return 'sabado';
+    if (proyeccionStr === '17/10') return 'domingo';
     return null;
   };
 

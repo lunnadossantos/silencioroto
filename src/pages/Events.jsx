@@ -4,7 +4,7 @@ import { CATALOGO_ACTIVIDADES } from "../data/events";
 import PageHero from "../components/PageHero";
 
 const Events = () => {
-  const [selectedDay, setSelectedDay] = useState("16");
+  const [selectedDay, setSelectedDay] = useState("15");
 
   const actividadesFiltradas = CATALOGO_ACTIVIDADES.filter(
     (actividad) => actividad.fecha.split("/")[0] === selectedDay
@@ -30,9 +30,9 @@ const Events = () => {
           <div className="flex gap-10 justify-center lg:gap-20 border-b border-gray">
 
             {[
-              { day: "16", label: "VIERNES 16" },
-              { day: "17", label: "SÁBADO 17" },
-              { day: "18", label: "DOMINGO 18" },
+              { day: "15", label: "VIERNES 15" },
+              { day: "16", label: "SÁBADO 16" },
+              { day: "17", label: "DOMINGO 17" },
             ].map((item) => (
               <button
                 key={item.day}

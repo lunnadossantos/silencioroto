@@ -2,7 +2,7 @@
 
 [English](README.md) | **Español**
 
-**Festival de cine documental sobre crímenes reales · Málaga · 16–18 de octubre**
+**Festival de cine documental sobre crímenes reales · Málaga · 15–17 de octubre**
 
 Silencio Roto es la web de un festival de cine **ficticio**: tres días de proyecciones de documentales sobre casos reales de crimen, con coloquios, mesas redondas y actividades. El festival nace en nombre de las víctimas. No busca lo morboso, busca darles voz y que el público conozca lo que ocurrió.
 

@@ -12,7 +12,7 @@ export const CATALOGO_ACTIVIDADES = [
     titulo: 'La verdad y su relato',
     invitado: 'Beatriz Vicente',
     profesion: 'Criminóloga | Abogada',
-    fecha: '16/10/2026',
+    fecha: '15/10/2027',
     hora: '18:00',
     lugar: 'La Térmica',
     descripcion: 'Explora el espacio intermedio entre la realidad del hecho y su construcción narrativa, donde se define lo que se recuerda y lo que se olvida.'
@@ -24,7 +24,7 @@ export const CATALOGO_ACTIVIDADES = [
     tipo: 'Mesa redonda',
     titulo: 'Cuando el crimen se convierte en noticia',
     profesion: 'Especialistas invitados',
-    fecha: '17/10/2026',
+    fecha: '16/10/2027',
     hora: '16:30',
     lugar: 'Centro Cultural La Malagueta',
     descripcion: 'Profesionales de distintas disciplinas analizan cómo los medios construyen y transforman los casos criminales en fenómenos culturales.'
@@ -38,7 +38,7 @@ export const CATALOGO_ACTIVIDADES = [
     titulo: 'Reconstruir la realidad',
     invitado: 'Laura García',
     profesion: 'Documentalista',
-    fecha: '18/10/2026',
+    fecha: '17/10/2027',
     hora: '11:00',
     lugar: 'La Térmica',
     descripcion: 'Una sesión dedicada al uso del archivo audiovisual y la investigación documental para reconstruir historias lo más parecidas a la realidad posible.'
@@ -52,7 +52,7 @@ export const CATALOGO_ACTIVIDADES = [
     titulo: 'Investigar para contar',
     invitado: 'Pablo Trincia',
     profesion: 'Periodista | Investigador',
-    fecha: '17/10/2026',
+    fecha: '16/10/2027',
     hora: '18:00',
     lugar: 'La Térmica',
     descripcion: 'Una conversación sobre los límites éticos del periodismo de investigación y el impacto de los relatos criminales en la opinión pública.'
@@ -64,7 +64,7 @@ export const CATALOGO_ACTIVIDADES = [
     tipo: 'Taller',
     titulo: 'Del caso al relato',
     profesion: 'Actividad participativa',
-    fecha: '18/10/2026',
+    fecha: '17/10/2027',
     hora: '16:00',
     lugar: 'Centro Cultural La Malagueta',
     descripcion: 'Taller práctico sobre la construcción de relatos documentales, desde la investigación inicial hasta el montaje final.'
@@ -76,7 +76,7 @@ export const CATALOGO_ACTIVIDADES = [
     tipo: 'Proyección comentada',
     titulo: 'La mirada del espectador',
     profesion: 'Análisis audiovisual',
-    fecha: '16/10/2026',
+    fecha: '15/10/2027',
     hora: '21:00',
     lugar: 'Centro Cultural La Malagueta',
     descripcion: 'Proyección especial seguida de un análisis sobre cómo el lenguaje cinematográfico construye la tensión y la percepción de los hechos.'
@@ -88,7 +88,7 @@ export const CATALOGO_ACTIVIDADES = [
     tipo: 'Debate',
     titulo: 'Realidad, show y audiencia',
     profesion: 'Periodistas y criminólogos',
-    fecha: '17/10/2026',
+    fecha: '16/10/2027',
     hora: '20:30',
     lugar: 'Centro Cultural La Malagueta',
     descripcion: 'Un debate abierto sobre la responsabilidad ética de creadores, plataformas y espectadores ante historias basadas en crímenes reales.'
@@ -100,7 +100,7 @@ export const CATALOGO_ACTIVIDADES = [
     tipo: 'Clausura',
     titulo: 'Lo que permanece',
     profesion: 'Equipo Silencio Roto',
-    fecha: '18/10/2026',
+    fecha: '17/10/2027',
     hora: '20:00',
     lugar: 'Centro Cultural La Malagueta',
     descripcion: 'Encuentro abierto para reflexionar sobre los temas abordados durante el festival y compartir conclusiones con el público.'
