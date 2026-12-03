@@ -1,5 +1,4 @@
-import React, { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useState, useEffect } from 'react';
 import Card from "../components/Card";
 import EventCard from "../components/Event";
 import { CATALOGO_ACTIVIDADES } from "../data/events";
@@ -20,8 +19,6 @@ const Home = () => {
   const pelisDestacadas = CATALOGO_PELIS.filter(
     (pelicula) => pelicula.destacado
   );
-
-  const navigate = useNavigate();
 
   // Constantes y lógica para el Contador Regresivo (15 Octubre 2027)
   const targetDate = new Date('2027-10-15T00:00:00').getTime();

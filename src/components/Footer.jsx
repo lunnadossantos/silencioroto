@@ -46,7 +46,6 @@ function Footer() {
     // Si pasa las validaciones, limpia errores y activa éxito
     setError("");
     setEstadoSuscripcion("exito");
-    const correoGuardado = email;
     setEmail("");
 
     setTimeout(() => {

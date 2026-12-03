@@ -1,6 +1,5 @@
-import { Link } from 'react-router-dom';
 import { useNavigate, useLocation } from "react-router-dom";
-import React, { useState, useRef } from 'react';
+import { useState, useRef } from 'react';
 import { CATALOGO_PELIS } from '../data/movies';
 import reservaHero from "../assets/img/hero-reserva.webp";
 import minus from "../assets/img/minus-tickets.svg";
