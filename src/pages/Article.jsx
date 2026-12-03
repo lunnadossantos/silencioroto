@@ -55,8 +55,7 @@ const Article = () => {
 
         <div className="absolute -bottom-6 md:-bottom-8 lg:-bottom-10 left-4 lg:left-40">
           <h1
-            className="text-5xl md:text-6xl lg:text-6xl"
-            style={{ fontFamily: "Mirtha Display" }}
+            className="font-display text-5xl md:text-6xl lg:text-6xl"
           >
             {titulo}
           </h1>
@@ -70,7 +69,6 @@ const Article = () => {
         <section className="px-4 md:px-8 lg:px-50 mb-8">
           <p
             className="text-gray"
-            style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             {pais} · {creacion} · {direccion}
           </p>
@@ -84,14 +82,12 @@ const Article = () => {
 
               <h2
                 className="text-orange uppercase mb-2"
-                style={{ fontFamily: "Plus Jakarta Sans" }}
               >
                 CUÁNDO
               </h2>
 
               <div
                 className="flex gap-2 text-gray"
-                style={{ fontFamily: "Plus Jakarta Sans" }}
               >
                 <p>{proyeccion}</p>
                 <p>·</p>
@@ -105,13 +101,12 @@ const Article = () => {
             <section className="flex justify-between border-b border-gray py-4">
               <h2
                 className="text-orange uppercase mb-2"
-                style={{ fontFamily: "Plus Jakarta Sans" }}
               >
                 DÓNDE
               </h2>
 
               <p className="flex gap-2 text-gray"
-                style={{ fontFamily: "Plus Jakarta Sans" }}>
+                >
                 {lugar}
               </p>
             </section>
@@ -128,14 +123,12 @@ const Article = () => {
         <section className="px-4 md:px-8 lg:px-50 mb-12 ">
           <h2
             className="text-gray uppercase mb-4"
-            style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             SINOPSIS
           </h2>
 
           <p
             className="text-gray"
-            style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             {sinopsis}
           </p>
@@ -151,7 +144,6 @@ const Article = () => {
 
           <p
             className="text-orange mt-2"
-            style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             {descripcionFotoCaso}
           </p>
@@ -162,7 +154,6 @@ const Article = () => {
         <section className="px-4 md:px-8 mb-12 lg:px-50">
           <h2
             className="text-gray uppercase mb-6"
-            style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             DETALLES DEL CASO
           </h2>
@@ -171,15 +162,13 @@ const Article = () => {
             {details.map((detail) => (
               <li key={detail.title} className={detailItemClass}>
                 <span
-                  className="tracking-wider text-2xl text-beige"
-                  style={{ fontFamily: "Mirtha Display" }}
+                  className="font-display tracking-wider text-2xl text-beige"
                 >
                   {detail.title}
                 </span>
 
                 <span
                   className="text-gray"
-                  style={{ fontFamily: "Plus Jakarta Sans" }}
                 >
                   {detail.value}
                 </span>
@@ -192,7 +181,6 @@ const Article = () => {
         <section className="px-4 md:px-8 pb-8 lg:px-50">
           <h2
             className="text-gray uppercase mb-6"
-            style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             TRÁILER
           </h2>

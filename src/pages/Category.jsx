@@ -21,8 +21,7 @@ const Category = () => {
         />
 
         <h1
-          className="absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40"
-          style={{ fontFamily: "Mirtha Display" }}
+          className="font-display absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40"
         >
           PROGRAMA OFICIAL
         </h1>
@@ -34,14 +33,12 @@ const Category = () => {
         <section className="py-8 lg:py-12">
           <h2
             className="text-orange mb-4 text-sm md:text-base"
-            style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             EDICIÓN 2026
           </h2>
 
           <p
             className="text-base lg:text-lg text-gray"
-            style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             Selección de documentales que exploran casos reales de crimen, justicia y memoria. Todas las proyecciones se presentan en versión original.
           </p>
@@ -68,7 +65,6 @@ const Category = () => {
                       : "text-gray"
                     }
           `}
-                  style={{ fontFamily: "Plus Jakarta Sans" }}
                 >
                   {item.label}
                 </span>

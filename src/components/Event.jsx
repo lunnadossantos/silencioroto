@@ -27,15 +27,13 @@ function EventCard({ info }) {
         {/* Nombre + profesión */}
         <div className="flex flex-col gap-4 mb-4">
           <h2
-            className="text-beige text-3xl"
-            style={{ fontFamily: "Mirtha Display" }}
+            className="font-display text-beige text-3xl"
           >
             {invitado}
           </h2>
 
           <p
             className="text-orange"
-            style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             {profesion}
           </p>
@@ -49,7 +47,6 @@ function EventCard({ info }) {
             min-[650px]:min-h-[150px]
             min-xl:min-h-[100px]
           "
-          style={{ fontFamily: "Plus Jakarta Sans" }}
         >
           {descripcion}
         </p>

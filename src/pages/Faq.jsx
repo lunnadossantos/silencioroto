@@ -46,8 +46,7 @@ function FAQ() {
           />
 
           <h1
-            className="absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40"
-            style={{ fontFamily: "Mirtha Display" }}
+            className="font-display absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40"
           >
             PREGUNTAS FRECUENTES
           </h1>
@@ -58,7 +57,6 @@ function FAQ() {
           <section className="py-8 lg:py-12">
             <p
               className="text-base lg:text-lg text-gray"
-              style={{ fontFamily: "Plus Jakarta Sans" }}
             >
               Aquí encontrarás respuestas a las preguntas más habituales sobre
               el festival, las entradas, las actividades y el acceso a las
@@ -82,7 +80,6 @@ function FAQ() {
                     >
                       <span
                         className="text-beige text-base  pr-4 tracking-wide group-hover:opacity-80 transition-opacity"
-                        style={{ fontFamily: "Plus Jakarta Sans" }}
                       >
                         {faq.question}
                       </span>
@@ -106,7 +103,6 @@ function FAQ() {
                       <div className="overflow-hidden">
                         <p
                           className="text-gray text-sm lg:text-base leading-relaxed"
-                          style={{ fontFamily: "Plus Jakarta Sans" }}
                         >
                           {faq.answer}
                         </p>

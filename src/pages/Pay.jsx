@@ -214,7 +214,7 @@ const CheckoutPage = () => {
       {!isSuccess && (
         <section className="relative mb-20">
           <img src={reservaHero} alt="Entradas" className="w-full h-[220px] md:h-[320px] lg:h-[300px] object-cover" />
-          <h1 className="absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40" style={{ fontFamily: "Mirtha Display" }}>
+          <h1 className="font-display absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40">
             RESERVA DE ENTRADAS
           </h1>
         </section>
@@ -238,7 +238,7 @@ const CheckoutPage = () => {
           {/* PANTALLA PASO FINAL: RESERVA COMPLETADA */}
           {isSuccess ? (
             <div className="text-center pt-10 pb-4 flex flex-col items-center justify-between min-h-[75vh] animate-fadeIn">
-              <h2 className="text-beige text-2xl lg:text-3xl tracking-widest uppercase mx-auto" style={{ fontFamily: "Mirtha Display" }}>
+              <h2 className="font-display text-beige text-2xl lg:text-3xl tracking-widest uppercase mx-auto">
                 GRACIAS POR FORMAR PARTE DE SILENCIO ROTO
               </h2>
 
@@ -253,12 +253,12 @@ const CheckoutPage = () => {
               </div>
 
               <div className="flex flex-col gap-4 px-2">
-                <p style={{ fontFamily: "Plus Jakarta Sans" }} className="text-gray text-base">
+                <p className="text-gray text-base">
                   Las entradas han sido enviadas al correo electrónico indicado durante el proceso de compra.
                 </p>
               </div>
 
-              <div className="mt-6 mb-10 flex flex-col gap-1 font-sans">
+              <div className="mt-6 mb-10 flex flex-col gap-1">
                 <span className="text-orange text-sm uppercase font-semibold">
                   REFERENCIA DE COMPRA
                 </span>
@@ -283,11 +283,11 @@ const CheckoutPage = () => {
               {currentStep === 1 && (
                 <>
                   <p className="text-base lg:text-lg lg:text-base text-gray"
-                    style={{ fontFamily: "Plus Jakarta Sans" }}>
+                    >
                     Las entradas están sujetas a disponibilidad. Máximo 9 entradas por compra.
                   </p>
 
-                  <div className="flex flex-col gap-3 font-sans" style={{ fontFamily: "Plus Jakarta Sans" }} >
+                  <div className="flex flex-col gap-3">
                     <h2 className="text-sm md:text-base lg:text-base text-orange"
                     >SELECCIONA EL TIPO DE ENTRADA</h2>
                     {['individual', 'diario', 'completo'].map((type) => (
@@ -303,7 +303,7 @@ const CheckoutPage = () => {
                   </div>
 
                   {(ticketType === 'individual' || ticketType === 'diario') && (
-                    <div className="flex flex-col gap-3 font-sans" style={{ fontFamily: "Plus Jakarta Sans" }}>
+                    <div className="flex flex-col gap-3">
                       <h2 className="text-sm md:text-base lg:text-base text-orange">SELECCIONA UN DÍA</h2>
                       {['viernes', 'sabado', 'domingo'].map((day) => (
                         <button
@@ -318,7 +318,7 @@ const CheckoutPage = () => {
                   )}
 
                   {ticketType === 'individual' && selectedDay && (
-                    <div className="flex flex-col gap-3 font-sans" style={{ fontFamily: "Plus Jakarta Sans" }}>
+                    <div className="flex flex-col gap-3">
                       <h2 className="text-sm md:text-base lg:text-base text-orange">SELECCIONA UNA PROYECCIÓN</h2>
                       <div className="flex flex-col gap-2">
                         {filteredMovies.map((movie) => (
@@ -328,7 +328,7 @@ const CheckoutPage = () => {
                             className={`cursor-pointer w-full py-3 px-4 border text-left text-s transition-all flex justify-between items-center ${selectedMovie?.id === movie.id ? 'border-orange text-orange bg-orange/5' : 'border-gray text-gray hover:border-gray'}`}
                           >
                             <span className="truncate max-w-[200px] lg:max-w-[280px]">{movie.titulo}</span>
-                            <span style={{ fontFamily: "Plus Jakarta Sans" }} className={`shrink-0 font-mono transition-all ${selectedMovie?.id === movie.id ? 'text-orange' : 'text-gray'
+                            <span className={`shrink-0 transition-all ${selectedMovie?.id === movie.id ? 'text-orange' : 'text-gray'
                               }`}>
                               {movie.hora}h
                             </span>
@@ -339,7 +339,7 @@ const CheckoutPage = () => {
                   )}
 
                   {isSelectionComplete && (
-                    <div className="flex flex-col gap-6 mt-2" style={{ fontFamily: "Plus Jakarta Sans" }}>
+                    <div className="flex flex-col gap-6 mt-2">
                       <div className="flex flex-col gap-3">
                         <h2 className="text-orange text-sm uppercase">SELECCIONA LA CANTIDAD DE ENTRADAS</h2>
                         <div className="flex items-center justify-between p-2">
@@ -392,7 +392,7 @@ const CheckoutPage = () => {
 
               {/* VISTA DEL PASO 2: DATOS DEL PAGADOR */}
               {currentStep === 2 && (
-                <form style={{ fontFamily: "Plus Jakarta Sans" }} onSubmit={handleNextStepTwo} className="flex flex-col gap-7">
+                <form onSubmit={handleNextStepTwo} className="flex flex-col gap-7">
                   <h2 className="text-base lg:text-lg lg:text-base text-gray">Rellene los datos para recibir sus entradas y gestionar la compra. Las entradas se enviarán al correo electrónico indicado.</h2>
                   {['nombre', 'apellidos', 'email', 'confirmEmail'].map((field) => (
                     <div key={field} className="flex flex-col gap-1.5">
@@ -430,7 +430,7 @@ const CheckoutPage = () => {
 
               {/* VISTA DEL PASO 3: RESUMEN DE COMPRA */}
               {currentStep === 3 && (
-                <div style={{ fontFamily: "Plus Jakarta Sans" }} className="flex flex-col gap-6">
+                <div className="flex flex-col gap-6">
                   <p className="text-base lg:text-lg lg:text-base text-gray">Revise que toda la información a continuación es correcta para proceder al pago.</p>
                   <div className="flex flex-col">
                     <div className="flex justify-between items-center py-4 border-b border-gray text-sm"><span className="text-orange uppercase tracking-wider">Tipo Entrada</span><span className="text-gray">{getTicketLabel()}</span></div>
@@ -453,7 +453,7 @@ const CheckoutPage = () => {
 
               {/* VISTA DEL PASO 4: PAGO */}
               {currentStep === 4 && (
-                <div className="flex flex-col gap-6" style={{ fontFamily: "Plus Jakarta Sans" }}>
+                <div className="flex flex-col gap-6">
                   <p className="text-base lg:text-lg lg:text-base text-gray">
                     Su reserva está casi lista. Finalice el proceso de pago para confirmar las entradas.
                   </p>

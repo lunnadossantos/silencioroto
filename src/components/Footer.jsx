@@ -63,8 +63,7 @@ function Footer() {
         {/* Newsletter */}
         <div className="lg:w-[40%]">
           <h2
-            className="mb-4 text-5xl"
-            style={{ fontFamily: "Mirtha Display" }}
+            className="font-display mb-4 text-5xl"
           >
             Newsletter
           </h2>
@@ -86,7 +85,6 @@ function Footer() {
             {error && (
               <p 
                 className="text-black text-xs font-medium tracking-wide mt-0.5 mb-1"
-                style={{ fontFamily: "Plus Jakarta Sans" }}
               >
                 {error}
               </p>
@@ -119,7 +117,6 @@ function Footer() {
                 <Link
                   to={item.to}
                   className="text-sm"
-                  style={{ fontFamily: "Plus Jakarta Sans" }}
                 >
                   {item.label}
                 </Link>
