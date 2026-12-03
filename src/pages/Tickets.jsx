@@ -54,7 +54,7 @@ const TicketCards = () => {
         />
 
         <h1
-          className="absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-[var(--color-beige)] md:px-8 lg:px-40"
+          className="absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40"
           style={{ fontFamily: "Mirtha Display" }}
         >
           ENTRADAS
@@ -64,7 +64,7 @@ const TicketCards = () => {
         {/* Intro */}
         <section className="py-8 lg:py-12">
           <p
-            className="text-base lg:text-lg text-[var(--color-gray)]"
+            className="text-base lg:text-lg text-gray"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             Elige la modalidad que mejor se adapte a tu recorrido: desde sesiones individuales
@@ -77,23 +77,23 @@ const TicketCards = () => {
           {tickets.map((ticket, index) => (
             <div
               key={index}
-              className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.33%-22px)] bg-black border border-[var(--color-orange)]/60 flex flex-col justify-between pt-6 transition-transform duration-300 hover:scale-105"
+              className="w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.33%-22px)] bg-black border border-orange/60 flex flex-col justify-between pt-6 transition-transform duration-300 hover:scale-105"
             >
               {/* 1. Contenido Superior (Título, Descripción y Checklists) */}
               <div className="px-6 md:px-7 flex-grow">
-                <h3 className="text-[var(--color-orange)] tracking-wider mb-4 uppercase" style={{ fontFamily: "Plus Jakarta Sans" }}>
+                <h3 className="text-orange tracking-wider mb-4 uppercase" style={{ fontFamily: "Plus Jakarta Sans" }}>
                   {ticket.titulo}
                 </h3>
 
-                <p className="text-[var(--color-beige)] text-sm mb-6 sm:min-h-[40px]" style={{ fontFamily: "Plus Jakarta Sans" }}>
+                <p className="text-beige text-sm mb-6 sm:min-h-[40px]" style={{ fontFamily: "Plus Jakarta Sans" }}>
                   {ticket.descripcion}
                 </p>
 
                 <ul className="space-y-3.5 mb-8">
                   {ticket.caracteristicas.map((feature, idx) => (
-                    <li key={idx} className="flex items-start gap-3 text-sm text-[var(--color-gray)]" style={{ fontFamily: "Plus Jakarta Sans" }}>
+                    <li key={idx} className="flex items-start gap-3 text-sm text-gray" style={{ fontFamily: "Plus Jakarta Sans" }}>
                       <svg
-                        className="w-4 h-4 text-[var(--color-orange)] shrink-0 mt-0.5"
+                        className="w-4 h-4 text-orange shrink-0 mt-0.5"
                         fill="none"
                         stroke="currentColor"
                         strokeWidth="3"
@@ -110,13 +110,13 @@ const TicketCards = () => {
 
               {/* 2. Bloque del Precio */}
               <div className="flex items-baseline gap-1.5 mt-auto px-6 md:px-8 mb-8">
-                <span className="text-5xl text-[var(--color-beige)]" style={{ fontFamily: "Mirtha Display" }}>
+                <span className="text-5xl text-beige" style={{ fontFamily: "Mirtha Display" }}>
                   {ticket.precio}
                 </span>
-                <span className="text-3xl text-[var(--color-beige)] uppercase" style={{ fontFamily: "Mirtha Display" }}>
+                <span className="text-3xl text-beige uppercase" style={{ fontFamily: "Mirtha Display" }}>
                   EUR
                 </span>
-                <span className="text-xs text-[var(--color-gray)]" style={{ fontFamily: "Plus Jakarta Sans" }}>/ I.V.A Inc.</span>
+                <span className="text-xs text-gray" style={{ fontFamily: "Plus Jakarta Sans" }}>/ I.V.A Inc.</span>
               </div>
 
               {/* 3. Botón Comprar */}

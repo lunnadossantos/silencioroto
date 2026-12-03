@@ -40,10 +40,10 @@ const Article = () => {
   ];
 
   const detailItemClass =
-    "flex justify-between items-center border-b border-[var(--color-gray)] pb-2";
+    "flex justify-between items-center border-b border-gray pb-2";
 
   return (
-    <div className="text-[var(--color-beige)]">
+    <div className="text-beige">
       {/* HERO */}
       <section className="relative">
         <img
@@ -69,7 +69,7 @@ const Article = () => {
         {/* Datos película */}
         <section className="px-4 md:px-8 lg:px-50 mb-8">
           <p
-            className="text-[var(--color-gray)]"
+            className="text-gray"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             {pais} · {creacion} · {direccion}
@@ -80,17 +80,17 @@ const Article = () => {
         <ul className="px-4 md:px-8 lg:px-50">
           <li>
             {/* CUÁNDO */}
-            <section className="flex justify-between border-b border-[var(--color-gray)] py-4">
+            <section className="flex justify-between border-b border-gray py-4">
 
               <h2
-                className="text-[var(--color-orange)] uppercase mb-2"
+                className="text-orange uppercase mb-2"
                 style={{ fontFamily: "Plus Jakarta Sans" }}
               >
                 CUÁNDO
               </h2>
 
               <div
-                className="flex gap-2 text-[var(--color-gray)]"
+                className="flex gap-2 text-gray"
                 style={{ fontFamily: "Plus Jakarta Sans" }}
               >
                 <p>{proyeccion}</p>
@@ -102,15 +102,15 @@ const Article = () => {
 
           <li>
             {/* DÓNDE */}
-            <section className="flex justify-between border-b border-[var(--color-gray)] py-4">
+            <section className="flex justify-between border-b border-gray py-4">
               <h2
-                className="text-[var(--color-orange)] uppercase mb-2"
+                className="text-orange uppercase mb-2"
                 style={{ fontFamily: "Plus Jakarta Sans" }}
               >
                 DÓNDE
               </h2>
 
-              <p className="flex gap-2 text-[var(--color-gray)]"
+              <p className="flex gap-2 text-gray"
                 style={{ fontFamily: "Plus Jakarta Sans" }}>
                 {lugar}
               </p>
@@ -127,14 +127,14 @@ const Article = () => {
         {/* SINOPSIS */}
         <section className="px-4 md:px-8 lg:px-50 mb-12 ">
           <h2
-            className="text-[var(--color-gray)] uppercase mb-4"
+            className="text-gray uppercase mb-4"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             SINOPSIS
           </h2>
 
           <p
-            className="text-[var(--color-gray)]"
+            className="text-gray"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             {sinopsis}
@@ -150,7 +150,7 @@ const Article = () => {
           />
 
           <p
-            className="text-[var(--color-orange)] mt-2"
+            className="text-orange mt-2"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             {descripcionFotoCaso}
@@ -161,7 +161,7 @@ const Article = () => {
         {/* DETALLES */}
         <section className="px-4 md:px-8 mb-12 lg:px-50">
           <h2
-            className="text-[var(--color-gray)] uppercase mb-6"
+            className="text-gray uppercase mb-6"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             DETALLES DEL CASO
@@ -171,14 +171,14 @@ const Article = () => {
             {details.map((detail) => (
               <li key={detail.title} className={detailItemClass}>
                 <span
-                  className="tracking-wider text-2xl text-[var(--color-beige)]"
+                  className="tracking-wider text-2xl text-beige"
                   style={{ fontFamily: "Mirtha Display" }}
                 >
                   {detail.title}
                 </span>
 
                 <span
-                  className="text-[var(--color-gray)]"
+                  className="text-gray"
                   style={{ fontFamily: "Plus Jakarta Sans" }}
                 >
                   {detail.value}
@@ -191,7 +191,7 @@ const Article = () => {
         {/* TRÁILER */}
         <section className="px-4 md:px-8 pb-8 lg:px-50">
           <h2
-            className="text-[var(--color-gray)] uppercase mb-6"
+            className="text-gray uppercase mb-6"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             TRÁILER

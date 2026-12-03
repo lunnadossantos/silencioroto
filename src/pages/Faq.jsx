@@ -46,7 +46,7 @@ function FAQ() {
           />
 
           <h1
-            className="absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-[var(--color-beige)] md:px-8 lg:px-40"
+            className="absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40"
             style={{ fontFamily: "Mirtha Display" }}
           >
             PREGUNTAS FRECUENTES
@@ -57,7 +57,7 @@ function FAQ() {
           {/* Intro */}
           <section className="py-8 lg:py-12">
             <p
-              className="text-base lg:text-lg text-[var(--color-gray)]"
+              className="text-base lg:text-lg text-gray"
               style={{ fontFamily: "Plus Jakarta Sans" }}
             >
               Aquí encontrarás respuestas a las preguntas más habituales sobre
@@ -74,14 +74,14 @@ function FAQ() {
                 return (
                   <article
                     key={faq.question}
-                    className="border-b border-[var(--color-gray)]/40"
+                    className="border-b border-gray/40"
                   >
                     <button
                       onClick={() => setOpenQuestion(isOpen ? null : index)}
                       className="w-full flex justify-between items-center py-5 lg:py-6 text-left group transition-all"
                     >
                       <span
-                        className="text-[var(--color-beige)] text-base  pr-4 tracking-wide group-hover:opacity-80 transition-opacity"
+                        className="text-beige text-base  pr-4 tracking-wide group-hover:opacity-80 transition-opacity"
                         style={{ fontFamily: "Plus Jakarta Sans" }}
                       >
                         {faq.question}
@@ -105,7 +105,7 @@ function FAQ() {
                     >
                       <div className="overflow-hidden">
                         <p
-                          className="text-[var(--color-gray)] text-sm lg:text-base leading-relaxed"
+                          className="text-gray text-sm lg:text-base leading-relaxed"
                           style={{ fontFamily: "Plus Jakarta Sans" }}
                         >
                           {faq.answer}
