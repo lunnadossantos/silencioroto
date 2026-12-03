@@ -17,7 +17,7 @@ const CheckoutPage = () => {
 
   const changeStepAndScroll = (stepNumber) => {
     setCurrentStep(stepNumber);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    stepsRef.current.scrollIntoView({ behavior: 'smooth' });
   };
 
   const [ticketType, setTicketType] = useState(location.state?.ticketType || 'individual');
@@ -221,7 +221,7 @@ const CheckoutPage = () => {
 
         {/* 2. MIGAS DE PAN */}
         {!isSuccess && (
-          <nav ref={stepsRef} className="flex gap-5 justify-center lg:gap-30 border-b border-gray px-4 py-2 mb-8 uppercase text-base lg:text-lg scroll-mt-6 ">
+          <nav ref={stepsRef} className="flex gap-5 justify-center lg:gap-30 border-b border-gray px-4 py-2 mb-8 uppercase text-base lg:text-lg scroll-mt-20 ">
             <span className={currentStep === 1 ? "text-orange " : "text-gray"}>Selección</span>
             <span className={currentStep === 2 ? "text-orange" : "text-gray"}>Datos</span>
             <span className={currentStep === 3 ? "text-orange" : "text-gray"}>Resumen</span>
