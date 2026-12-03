@@ -2,6 +2,7 @@ import { useState } from "react";
 import faqHero from "../assets/img/hero-faq.webp";
 import plus from "../assets/img/plus.svg";
 import minus from "../assets/img/minus.svg";
+import PageHero from "../components/PageHero";
 
 function FAQ() {
   const [openQuestion, setOpenQuestion] = useState(null);
@@ -38,19 +39,7 @@ function FAQ() {
     <div className="bg-black">
       <div>
         {/* Hero */}
-        <section className="relative mb-6">
-          <img
-            src={faqHero}
-            alt="Preguntas frecuentes"
-            className="w-full h-[220px] md:h-[320px] lg:h-[300px] object-cover"
-          />
-
-          <h1
-            className="font-display absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40"
-          >
-            PREGUNTAS FRECUENTES
-          </h1>
-        </section>
+        <PageHero image={faqHero} title="PREGUNTAS FRECUENTES" />
 
         <div className="mx-auto px-6 md:px-8 lg:px-40">
           {/* Intro */}

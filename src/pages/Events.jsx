@@ -1,6 +1,7 @@
 import { useState } from "react";
 import eventsHero from "../assets/img/hero-events.webp";
 import { CATALOGO_ACTIVIDADES } from "../data/events";
+import PageHero from "../components/PageHero";
 
 const Events = () => {
   const [selectedDay, setSelectedDay] = useState("16");
@@ -12,21 +13,8 @@ const Events = () => {
   return (
     <div>
       {/* Hero */}
-      <section className="relative mb-6">
-        <img
-          src={eventsHero}
-          alt="Actividades"
-          className="w-full h-[220px] md:h-[320px] lg:h-[300px] object-cover"
-        />
+      <PageHero image={eventsHero} title="ACTIVIDADES" />
 
-        <h1
-          className="font-display absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40"
-        >
-          ACTIVIDADES
-        </h1>
-
-
-      </section>
       {/* Intro */}
       <div className=" px-6 md:px-8 lg:px-40 py-12">
         <section className="mb-12">
