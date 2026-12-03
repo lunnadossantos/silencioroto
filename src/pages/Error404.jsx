@@ -11,16 +11,14 @@ const Error404 = () => {
         
         {/* Número 404 */}
         <span 
-          className="text-8xl md:text-9xl text-orange leading-none select-none"
-          style={{ fontFamily: "Mirtha Display" }}
+          className="font-display text-8xl md:text-9xl text-orange leading-none select-none"
         >
           404
         </span>
 
         {/* Título de error */}
         <h1 
-          className="text-2xl md:text-4xl text-beige tracking-widest uppercase"
-          style={{ fontFamily: "Mirtha Display" }}
+          className="font-display text-2xl md:text-4xl text-beige tracking-widest uppercase"
         >
           SE HA PERDIDO EN LA PENUMBRA
         </h1>
@@ -28,7 +26,6 @@ const Error404 = () => {
         {/* Texto explicativo */}
         <p 
           className="text-gray text-sm md:text-base leading-relaxed"
-          style={{ fontFamily: "Plus Jakarta Sans" }}
         >
           La página que estás buscando no existe o ha sido movida fuera del programa oficial.
         </p>
@@ -51,7 +48,6 @@ const Error404 = () => {
               window.scrollTo(0, 0);
             }}
             className="text-xs cursor-pointer text-gray uppercase tracking-wider underline hover:text-beige transition-colors py-2"
-            style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             Ver entradas disponibles
           </button>

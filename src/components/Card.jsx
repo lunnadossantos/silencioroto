@@ -32,7 +32,6 @@ function Card({ info }) {
           <div className="w-[30%] flex justify-end">
             <div
               className="text-right text-beige"
-              style={{ fontFamily: "Plus Jakarta Sans" }}
             >
               <p>{pais}</p>
               <p>{creacion}</p>
@@ -40,8 +39,7 @@ function Card({ info }) {
             </div>
 
             <div
-              className="absolute top-[70%] right-[17%] -translate-y-1/2 z-10 text-right text-beige"
-              style={{ fontFamily: "Mirtha Display" }}
+              className="font-display absolute top-[70%] right-[17%] -translate-y-1/2 z-10 text-right text-beige"
             >
               <p className="text-7xl -mr-4 ">
                 {proyeccion}
@@ -58,7 +56,6 @@ function Card({ info }) {
         <div className="py-4">
           <h2
             className="text-beige"
-            style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             {titulo}
           </h2>

@@ -26,7 +26,6 @@ function Header() {
         <nav className="hidden lg:block">
           <ul
             className="flex items-center gap-8"
-            style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             {menuItems.map((item) => (
               <li key={item.to}>
@@ -59,8 +58,7 @@ function Header() {
       {menuOpen && (
         <nav className="fixed left-0 top-12 w-full bg-black z-40 lg:hidden" style={{ height: 'calc(100vh - 3rem)' }}>
           <ul
-            className="flex flex-col items-center pt-12 gap-12 pb-12"
-            style={{ fontFamily: "Mirtha Display" }}
+            className="font-display flex flex-col items-center pt-12 gap-12 pb-12"
           >
             {menuItems.map((item) => (
               <li key={item.to}>

@@ -59,7 +59,7 @@ const Home = () => {
 
   return (
     <>
-      <div className="bg-black min-h-screen pb-20 text-gray font-sans" style={{ fontFamily: "Plus Jakarta Sans" }}>
+      <div className="bg-black min-h-screen pb-20 text-gray">
 
         {/* 1. SECCIÓN HERO ABSTRACTO */}
 
@@ -88,14 +88,13 @@ const Home = () => {
             <div className="w-full  mx-auto">
               <div className="border border-gray p-8 md:p-12 relative">
 
-                <span className="absolute -top-3 left-6 bg-black px-3 text-sm md:text-base  uppercase text-orange" style={{ fontFamily: "Plus Jakarta Sans" }}>
+                <span className="absolute -top-3 left-6 bg-black px-3 text-sm md:text-base  uppercase text-orange">
                   Concepto
                 </span>
 
                 {/* Título */}
                 <h2
-                  className="text-beige text-3xl md:text-4xl tracking-widest uppercase mb-6"
-                  style={{ fontFamily: "Mirtha Display" }}
+                  className="font-display text-beige text-3xl md:text-4xl tracking-widest uppercase mb-6"
                 >
                   Dignificando el relato real
                 </h2>
@@ -103,7 +102,6 @@ const Home = () => {
                 {/* Párrafo*/}
                 <p
                   className="text-base lg:text-lg text-gray font-light leading-relaxed opacity-90"
-                  style={{ fontFamily: "Plus Jakarta Sans" }}
                 >
                   Silencio Roto no es un festival sobre crímenes. Es un festival donde se transforma al público en parte activa de la memoria colectiva, alejándolo del consumo morboso. Simboliza el momento en el que una historia olvidada encuentra un espacio para ser escuchada.
                 </p>
@@ -115,36 +113,36 @@ const Home = () => {
           <section className="flex flex-col lg:flex-row lg:justify-between gap-8 px-6">
             {/* Cuándo */}
             <div className="flex flex-col gap-4">
-              <span style={{ fontFamily: "Plus Jakarta Sans" }} className="text-sm md:text-base uppercase text-orange tracking-widest ">CUÁNDO</span>
-              <h3 className="text-beige text-3xl tracking-wider" style={{ fontFamily: "Mirtha Display" }}>
+              <span className="text-sm md:text-base uppercase text-orange tracking-widest ">CUÁNDO</span>
+              <h3 className="font-display text-beige text-3xl tracking-wider">
                 16 - 18 OCTUBRE
               </h3>
-              <span style={{ fontFamily: "Plus Jakarta Sans" }} className="text-sm lg:text-base text-gray mt-2">Edición 2026. Málaga, España.</span>
+              <span className="text-sm lg:text-base text-gray mt-2">Edición 2026. Málaga, España.</span>
             </div>
 
             {/* Dónde / Espacios */}
             <div className="flex flex-col gap-4 lg:w-3/5">
-              <span style={{ fontFamily: "Plus Jakarta Sans" }} className="text-sm md:text-base uppercase text-orange tracking-widest">DÓNDE</span>
-              <h3 className="text-beige text-3xl tracking-wider" style={{ fontFamily: "Mirtha Display" }}>
+              <span className="text-sm md:text-base uppercase text-orange tracking-widest">DÓNDE</span>
+              <h3 className="font-display text-beige text-3xl tracking-wider">
                 ESPACIOS DEL FESTIVAL
               </h3>
 
               {/* Tabla de espacios */}
               <div className="flex flex-col text-sm mt-2">
                 <div className="flex justify-between items-center py-3.5 border-b border-gray/60">
-                  <span style={{ fontFamily: "Mirtha Display" }} className="text-beige text-2xl lg:text-3xl">Proyecciones</span>
+                  <span className="font-display text-beige text-2xl lg:text-3xl">Proyecciones</span>
                   <span className="text-sm lg:text-base text-gray font-light">Cine Albéniz</span>
                 </div>
                 <div className="flex justify-between items-center py-3.5 border-b border-gray/60">
-                  <span style={{ fontFamily: "Mirtha Display" }} className="text-beige text-2xl lg:text-3xl">Voces expertas</span>
+                  <span className="font-display text-beige text-2xl lg:text-3xl">Voces expertas</span>
                   <span className="text-sm lg:text-base text-gray font-light">La Térmica</span>
                 </div>
                 <div className="flex justify-between items-center py-3.5 border-b border-gray/60">
-                  <span style={{ fontFamily: "Mirtha Display" }} className="text-beige text-2xl lg:text-3xl">Apertura y clausura</span>
+                  <span className="font-display text-beige text-2xl lg:text-3xl">Apertura y clausura</span>
                   <span className="text-sm lg:text-base text-gray font-light">Teatro Cervantes</span>
                 </div>
                 <div className="flex justify-between items-center py-3.5 border-b border-gray/60">
-                  <span style={{ fontFamily: "Mirtha Display" }} className="text-beige text-2xl lg:text-3xl">Actividades</span>
+                  <span className="font-display text-beige text-2xl lg:text-3xl">Actividades</span>
                   <span className="text-sm lg:text-base text-gray font-light">Centro Cultural La Malagueta</span>
                 </div>
               </div>
@@ -154,7 +152,7 @@ const Home = () => {
           {/* CONTADOR REGRESIVO DISEÑO INTEGRADO */}
           {timeLeft.isOver ? (
             <section className="py-6 text-center">
-              <p className="text-orange text-xl tracking-widest uppercase font-light" style={{ fontFamily: "Mirtha Display" }}>
+              <p className="font-display text-orange text-xl tracking-widest uppercase font-light">
                 EL FESTIVAL HA COMENZADO
               </p>
             </section>
@@ -164,26 +162,25 @@ const Home = () => {
               <span
 
                 className="text-sm md:text-base uppercase tracking-[0.25em] text-orange block mb-8 lg:mb-16"
-                style={{ fontFamily: "Plus Jakarta Sans" }}
               >
                 CUENTA ATRÁS PARA EL COMIENZO
               </span>
 
               <div className="flex justify-center gap-8 md:gap-12 lg:gap-20 text-beige">
                 <div>
-                  <p className="text-4xl md:text-5xl lg:text-7xl w-14 lg:w-24 mb-3" style={{ fontFamily: "Mirtha Display" }}>
+                  <p className="font-display text-4xl md:text-5xl lg:text-7xl w-14 lg:w-24 mb-3">
                     {formatNumber(timeLeft.meses)}
                   </p>
                   <p className="text-xs lg:text-base uppercase tracking-widest text-gray mt-1">Meses</p>
                 </div>
                 <div>
-                  <p className="text-4xl md:text-5xl lg:text-7xl font-light w-14 lg:w-24 mb-3" style={{ fontFamily: "Mirtha Display" }}>
+                  <p className="font-display text-4xl md:text-5xl lg:text-7xl font-light w-14 lg:w-24 mb-3">
                     {formatNumber(timeLeft.dias)}
                   </p>
                   <p className="text-xs lg:text-base uppercase tracking-widest text-gray mt-1">Días</p>
                 </div>
                 <div>
-                  <p className="text-4xl md:text-5xl lg:text-7xl font-light w-14 lg:w-24 mb-3" style={{ fontFamily: "Mirtha Display" }}>
+                  <p className="font-display text-4xl md:text-5xl lg:text-7xl font-light w-14 lg:w-24 mb-3">
                     {formatNumber(timeLeft.horas)}
                   </p>
                   <p className="text-xs lg:text-base uppercase tracking-widest text-gray mt-1">Horas</p>
@@ -282,7 +279,6 @@ const Home = () => {
           <section className="w-full max-w-4xl mx-auto px-6 text-center">
             <span
               className="text-sm md:text-base uppercase tracking-[0.25em] text-orange block mb-8 lg:mb-10"
-              style={{ fontFamily: "Plus Jakarta Sans" }}
             >
               CON EL APOYO DE
             </span>

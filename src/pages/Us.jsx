@@ -51,8 +51,7 @@ function Nosotros() {
           />
 
           <h1
-            className="absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40"
-            style={{ fontFamily: "Mirtha Display" }}
+            className="font-display absolute -bottom-8 left-0 px-6 text-5xl lg:text-6xl text-beige md:px-8 lg:px-40"
           >
             SOBRE NOSOTROS
           </h1>
@@ -62,14 +61,13 @@ function Nosotros() {
           <section className="py-8 lg:py-12">
             <p 
               className="text-base lg:text-lg text-gray"
-              style={{ fontFamily: "Plus Jakarta Sans" }}
             >
               Silencio Roto es el resultado del trabajo de cinco personas unidas por un interés común: el cine documental, las historias reales y el poder de las narrativas para generar reflexión.
             </p>
           </section>
 
           <section className="pt-6 pb-16 flex flex-col gap-12">
-            <h2 className="text-orange text-xs uppercase tracking-[0.2em] font-semibold font-sans">
+            <h2 className="text-orange text-xs uppercase tracking-[0.2em] font-semibold">
               // EL EQUIPO DETRÁS DEL FESTIVAL
             </h2>
 
@@ -82,8 +80,7 @@ function Nosotros() {
                   {/* Número identificativo con fuente display */}
                   <div className="md:col-span-2 flex items-start">
                     <span 
-                      className="text-4xl md:text-5xl lg:text-6xl text-orange"
-                      style={{ fontFamily: "Mirtha Display" }}
+                      className="font-display text-4xl md:text-5xl lg:text-6xl text-orange"
                     >
                       {member.id}
                     </span>
@@ -92,14 +89,12 @@ function Nosotros() {
                   {/* Nombre y Cargo */}
                   <div className="md:col-span-4 flex flex-col justify-start">
                     <h3
-                      className="text-beige text-3xl lg:text-4xl tracking-wide uppercase mb-1"
-                      style={{ fontFamily: "Mirtha Display" }}
+                      className="font-display text-beige text-3xl lg:text-4xl tracking-wide uppercase mb-1"
                     >
                       {member.name}
                     </h3>
                     <p
-                      className="text-orange font-mono text-xs tracking-widest uppercase font-semibold"
-                      style={{ fontFamily: "Plus Jakarta Sans" }}
+                      className="text-orange text-xs tracking-widest uppercase font-semibold"
                     >
                       {member.role}
                     </p>
@@ -109,7 +104,6 @@ function Nosotros() {
                   <div className="md:col-span-6 flex items-center mt-2 md:mt-0">
                     <p
                       className="text-gray text-base lg:text-lg leading-relaxed opacity-90 "
-                      style={{ fontFamily: "Plus Jakarta Sans" }}
                     >
                       {member.description}
                     </p>

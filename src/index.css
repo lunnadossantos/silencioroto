@@ -4,6 +4,8 @@
   --color-beige: #F2E4C9;
   --color-orange: #B44E00;
   --color-gray: #858585;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-display: "Mirtha Display", serif;
 }
 
 #root {
@@ -12,21 +14,20 @@
   height: 100vh;
 }
 
-body{
+body {
   background-color: black;
 }
 
-@font-face{
+@font-face {
   font-family: "Mirtha Display";
   src: url("./assets/fonts/mirthadisplaytrial-regular.otf") format("opentype");
   font-weight: normal;
   font-style: normal;
 }
 
-@font-face{
+@font-face {
   font-family: "Plus Jakarta Sans";
   src: url("./assets/fonts/PlusJakartaSans-VariableFont_wght.ttf") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
-
