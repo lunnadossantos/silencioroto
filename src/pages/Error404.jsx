@@ -6,7 +6,7 @@ const Error404 = () => {
   const navigate = useNavigate();
 
   return (
-    <main className="bg-black flex flex-col items-center justify-center px-6 text-center p-10">
+    <div className="bg-black flex flex-col items-center justify-center px-6 text-center p-10">
       <div className="max-w-md w-full flex flex-col items-center gap-6 animate-fadeIn">
         
         {/* Número 404 */}
@@ -58,7 +58,7 @@ const Error404 = () => {
         </div>
 
       </div>
-    </main>
+    </div>
   );
 };
 

@@ -45,7 +45,7 @@ const TicketCards = () => {
   ];
 
   return (
-    <main className="bg-black min-h-screen">
+    <div className="bg-black min-h-screen">
       <section className="relative mb-6">
         <img
           src={ticketsHero}
@@ -131,7 +131,7 @@ const TicketCards = () => {
           ))}
         </div>
       </div>
-    </main>
+    </div>
   );
 };
 

@@ -43,7 +43,7 @@ const Article = () => {
     "flex justify-between items-center border-b border-[var(--color-gray)] pb-2";
 
   return (
-    <main className="text-[var(--color-beige)]">
+    <div className="text-[var(--color-beige)]">
       {/* HERO */}
       <section className="relative">
         <img
@@ -208,7 +208,7 @@ const Article = () => {
         </section>
 
       </div>
-    </main>
+    </div>
   );
 }
 

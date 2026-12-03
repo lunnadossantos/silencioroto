@@ -10,7 +10,7 @@ const Events = () => {
   );
 
   return (
-    <main>
+    <div>
       {/* Hero */}
       <section className="relative mb-6">
         <img
@@ -120,7 +120,7 @@ const Events = () => {
         </section>
       </div>
 
-    </main>
+    </div>
   );
 };
 

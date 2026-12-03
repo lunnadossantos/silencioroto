@@ -35,7 +35,7 @@ function FAQ() {
   ];
 
   return (
-    <main className="bg-black">
+    <div className="bg-black">
       <div>
         {/* Hero */}
         <section className="relative mb-6">
@@ -119,7 +119,7 @@ function FAQ() {
           </section>
         </div>
       </div>
-    </main>
+    </div>
   );
 }
 

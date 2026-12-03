@@ -59,7 +59,7 @@ const Home = () => {
 
   return (
     <>
-      <main className="bg-black min-h-screen pb-20 text-[var(--color-gray)] font-sans" style={{ fontFamily: "Plus Jakarta Sans" }}>
+      <div className="bg-black min-h-screen pb-20 text-[var(--color-gray)] font-sans" style={{ fontFamily: "Plus Jakarta Sans" }}>
 
         {/* 1. SECCIÓN HERO ABSTRACTO */}
 
@@ -295,7 +295,7 @@ const Home = () => {
 
         </div>
 
-      </main>
+      </div>
     </>
   );
 };
