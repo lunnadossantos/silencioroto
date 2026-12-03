@@ -49,9 +49,9 @@ const CheckoutPage = () => {
   const PRICES = { individual: 5, diario: 15, completo: 28 };
 
   const dayMapping = {
-    viernes: '16/10',
-    sabado: '17/10',
-    domingo: '18/10'
+    viernes: '15/10',
+    sabado: '16/10',
+    domingo: '17/10'
   };
 
   const handleTypeChange = (type) => {
@@ -165,7 +165,7 @@ const CheckoutPage = () => {
       setIsProcessing(true);
       setTimeout(() => {
         setIsProcessing(false);
-        const randomRef = `SR-2026-${Math.floor(10000 + Math.random() * 90000)}`;
+        const randomRef = `SR-2027-${Math.floor(10000 + Math.random() * 90000)}`;
         setOrderReference(randomRef);
         setIsSuccess(true);
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -200,11 +200,11 @@ const CheckoutPage = () => {
   };
 
   const getFormattedDate = () => {
-    if (ticketType === 'completo') return '16, 17 y 18 de Octubre';
+    if (ticketType === 'completo') return '15, 16 y 17 de Octubre';
     const dateStr = dayMapping[selectedDay];
+    if (dateStr === '15/10') return '15 de Octubre';
     if (dateStr === '16/10') return '16 de Octubre';
     if (dateStr === '17/10') return '17 de Octubre';
-    if (dateStr === '18/10') return '18 de Octubre';
     return '';
   };
 
@@ -261,7 +261,7 @@ const CheckoutPage = () => {
                   REFERENCIA DE COMPRA
                 </span>
                 <span className="text-gray text-sm">
-                  {orderReference || "SR-2026-153800"}
+                  {orderReference || "SR-2027-153800"}
                 </span>
               </div>
 

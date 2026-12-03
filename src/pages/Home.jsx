@@ -23,8 +23,8 @@ const Home = () => {
 
   const navigate = useNavigate();
 
-  // Constantes y lógica para el Contador Regresivo (16 Octubre 2026)
-  const targetDate = new Date('2026-10-16T00:00:00').getTime();
+  // Constantes y lógica para el Contador Regresivo (15 Octubre 2027)
+  const targetDate = new Date('2027-10-15T00:00:00').getTime();
   const [timeLeft, setTimeLeft] = useState({ meses: 0, dias: 0, horas: 0, isOver: false });
 
   useEffect(() => {
@@ -115,9 +115,9 @@ const Home = () => {
             <div className="flex flex-col gap-4">
               <span className="text-sm md:text-base uppercase text-orange tracking-widest ">CUÁNDO</span>
               <h3 className="font-display text-beige text-3xl tracking-wider">
-                16 - 18 OCTUBRE
+                15 - 17 OCTUBRE
               </h3>
-              <span className="text-sm lg:text-base text-gray mt-2">Edición 2026. Málaga, España.</span>
+              <span className="text-sm lg:text-base text-gray mt-2">Edición 2027. Málaga, España.</span>
             </div>
 
             {/* Dónde / Espacios */}

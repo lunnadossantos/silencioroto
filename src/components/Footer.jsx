@@ -149,9 +149,9 @@ function Footer() {
         <p>© 2026 Silencio Roto Festival.</p>
 
         <p>
-          Edición 2026 · Málaga, España
+          Edición 2027 · Málaga, España
           <br />
-          16–18 Octubre
+          15–17 Octubre
         </p>
       </div>
 

@@ -5,7 +5,7 @@ import heroProgram from "../assets/img/hero-program.webp";
 import PageHero from "../components/PageHero";
 
 const Category = () => {
-  const [selectedDay, setSelectedDay] = useState("16");
+  const [selectedDay, setSelectedDay] = useState("15");
 
   const peliculasFiltradas = CATALOGO_PELIS.filter(
     (peli) => peli.proyeccion === selectedDay + "/10"
@@ -23,7 +23,7 @@ const Category = () => {
           <h2
             className="text-orange mb-4 text-sm md:text-base"
           >
-            EDICIÓN 2026
+            EDICIÓN 2027
           </h2>
 
           <p
@@ -38,9 +38,9 @@ const Category = () => {
           <div className="flex gap-10 justify-center md:gap-25 lg:gap-40 border-b border-gray">
 
             {[
-              { day: "16", label: "VIERNES 16" },
-              { day: "17", label: "SÁBADO 17" },
-              { day: "18", label: "DOMINGO 18" },
+              { day: "15", label: "VIERNES 15" },
+              { day: "16", label: "SÁBADO 16" },
+              { day: "17", label: "DOMINGO 17" },
             ].map((item) => (
               <button
                 key={item.day}
