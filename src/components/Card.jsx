@@ -14,7 +14,7 @@ function Card({ info }) {
   } = info;
 
   return (
-    <article className="overflow-hidden max-w-[400px] border border-[var(--color-beige)] ">
+    <article className="overflow-hidden max-w-[400px] border border-beige ">
 
       <div className="p-3">
         {/* Parte superior */}
@@ -31,7 +31,7 @@ function Card({ info }) {
           {/* Información */}
           <div className="w-[30%] flex justify-end">
             <div
-              className="text-right text-[var(--color-beige)]"
+              className="text-right text-beige"
               style={{ fontFamily: "Plus Jakarta Sans" }}
             >
               <p>{pais}</p>
@@ -40,7 +40,7 @@ function Card({ info }) {
             </div>
 
             <div
-              className="absolute top-[70%] right-[17%] -translate-y-1/2 z-10 text-right text-[var(--color-beige)]"
+              className="absolute top-[70%] right-[17%] -translate-y-1/2 z-10 text-right text-beige"
               style={{ fontFamily: "Mirtha Display" }}
             >
               <p className="text-7xl -mr-4 ">
@@ -57,7 +57,7 @@ function Card({ info }) {
         {/* Título */}
         <div className="py-4">
           <h2
-            className="text-[var(--color-beige)]"
+            className="text-beige"
             style={{ fontFamily: "Plus Jakarta Sans" }}
           >
             {titulo}

@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-:root {
+@theme {
   --color-beige: #F2E4C9;
   --color-orange: #B44E00;
   --color-gray: #858585;
